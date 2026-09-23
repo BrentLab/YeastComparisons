@@ -1,0 +1,5 @@
+locus_tag,symbol,reason
+YCL018W,LEU2,selectable marker; artefactual signal
+YOR202W,HIS3,selectable marker; artefactual signal
+YOR201C,MRM1,divergently transcribed from the HIS3 promoter
+YOR203W,,promoter region lies within the HIS3 ORF; hops come from the HIS3 marker

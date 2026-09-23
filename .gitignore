@@ -1,0 +1,6 @@
+# Downloaded from Hugging Face (BrentLab/yeastresources); re-fetch with scripts/download.py
+data/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
