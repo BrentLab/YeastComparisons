@@ -11,26 +11,23 @@
  },
  "rows": [
   {
-   "height": 400,
+   "height": 360,
    "cells": [
     {
-     "file": "cc_enrichment_hist_GAT4_start_codon_500bp_plain_bin0.2_logy_pow2x_sq400.svg",
+     "file": "cc_enrichment_hist_GAT4_start_codon_500bp_plain_bin0.2_logy_pow2x_420x360.svg",
      "label": "A",
      "x": 0,
-     "w": 420,
-     "align": "top"
+     "w": 420
     },
     {
-     "file": "cc_enrichment_hist_GIS1_start_codon_500bp_plain_bin0.2_logy_pow2x_sq400.svg",
+     "file": "cc_enrichment_hist_GIS1_start_codon_500bp_plain_bin0.2_logy_pow2x_420x360.svg",
      "x": 420,
-     "w": 420,
-     "align": "top"
+     "w": 420
     },
     {
-     "file": "cc_enrichment_hist_GZF3_start_codon_500bp_plain_bin0.2_logy_pow2x_sq400.svg",
+     "file": "cc_enrichment_hist_GZF3_start_codon_500bp_plain_bin0.2_logy_pow2x_420x360.svg",
      "x": 840,
-     "w": 420,
-     "align": "top"
+     "w": 420
     }
    ]
   },
