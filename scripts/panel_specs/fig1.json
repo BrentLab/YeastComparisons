@@ -1,0 +1,122 @@
+{
+ "dir": "/Users/brent/Library/CloudStorage/OneDrive-WashingtonUniversityinSt.Louis/Publishing/Comparisons 2026/Figures/Raw Final",
+ "width": 1260,
+ "pad": 8,
+ "band": 0,
+ "letter": {
+  "size": 22,
+  "weight": "bold",
+  "dx": 3,
+  "dy": 22
+ },
+ "rows": [
+  {
+   "height": 360,
+   "cells": [
+    {
+     "file": "cc_enrichment_hist_GAT4_start_codon_500bp_plain_bin0.2_logy_pow2x.svg",
+     "label": "A",
+     "x": 0,
+     "w": 648
+    }
+   ]
+  },
+  {
+   "height": 400,
+   "cells": [
+    {
+     "file": "Fig1B_rank_response_kemmeren_YJL110C.svg",
+     "label": "B",
+     "x": 0,
+     "w": 420
+    },
+    {
+     "file": "Fig1C_rank_response_hackett_YJL110C.svg",
+     "label": "C",
+     "x": 420,
+     "w": 420
+    },
+    {
+     "file": "Fig1D_rank_response_degron_YJL110C.svg",
+     "label": "D",
+     "x": 840,
+     "w": 420
+    }
+   ],
+   "crop_top": 0
+  },
+  {
+   "height": 400,
+   "cells": [
+    {
+     "file": "Fig1E_top10_responsive_kemmeren.svg",
+     "label": "E",
+     "x": 0,
+     "w": 420
+    },
+    {
+     "file": "Fig1F_top10_responsive_hackett.svg",
+     "label": "F",
+     "x": 420,
+     "w": 420
+    },
+    {
+     "file": "Fig1G_top10_responsive_degron.svg",
+     "label": "G",
+     "x": 840,
+     "w": 420
+    }
+   ],
+   "crop_top": 0
+  },
+  {
+   "height": 410,
+   "cells": [
+    {
+     "file": "Fig1H-J_dto_significance.svg",
+     "label": "H",
+     "x": 0,
+     "w": 1260
+    },
+    {
+     "label": "I",
+     "x": 420,
+     "w": 420
+    },
+    {
+     "label": "J",
+     "x": 840,
+     "w": 420
+    }
+   ],
+   "crop_top": 48,
+   "crop_bottom": 30
+  },
+  {
+   "height": 320,
+   "cells": [
+    {
+     "file": "Fig1K_dto_venn_kemmeren.svg",
+     "label": "K",
+     "x": 0,
+     "w": 420,
+     "align": "top"
+    },
+    {
+     "file": "Fig1L_dto_venn_hackett.svg",
+     "label": "L",
+     "x": 420,
+     "w": 420,
+     "align": "top"
+    },
+    {
+     "file": "Fig1M_dto_venn_degron.svg",
+     "label": "M",
+     "x": 840,
+     "w": 420,
+     "align": "top"
+    }
+   ]
+  }
+ ]
+}
