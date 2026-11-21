@@ -119,7 +119,7 @@ def main(regulator: str, promoters: str, ymax: float | None, plain: bool = False
     bins = np.arange(np.floor(x.min() / bin_width), np.ceil(x.max() / bin_width) + 1) * bin_width
     if panel_pt:  # fixed-size panel (pt) with identical plot-area geometry for every TF
         pw, ph = panel_pt
-        left, right, bottom, top = 98, 10, 66, 40  # pt of room for y labels, x labels, title
+        left, right, bottom, top = 66, 8, 66, 40  # pt of room for y labels, x labels, title
         fig = plt.figure(figsize=(pw / 72, ph / 72))
         ax = fig.add_axes([left / pw, bottom / ph, (pw - left - right) / pw, (ph - bottom - top) / ph])
     else:
