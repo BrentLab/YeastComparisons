@@ -103,7 +103,8 @@ def label_spikes(fig, ax, bins, bar_tops, labels_by_bin: dict[int, list[str]]) -
 
 def main(regulator: str, promoters: str, ymax: float | None, plain: bool = False,
          bin_width: float = BIN_WIDTH, log_y: bool = False, pow2_x: bool = False,
-         out_dir: Path = FIG_DIR, verbose: bool = True, panel_sizes: bool = False) -> None:
+         out_dir: Path = FIG_DIR, verbose: bool = True, panel_sizes: bool = False,
+         square: float = 0) -> None:
     data = PROMOTER_SETS[promoters]
     df = drop_blacklisted(pl.read_parquet(data).filter(pl.col("regulator_symbol") == regulator))
     if df.is_empty():
@@ -116,7 +117,11 @@ def main(regulator: str, promoters: str, ymax: float | None, plain: bool = False
     low = df["low_count"].to_numpy()
 
     bins = np.arange(np.floor(x.min() / bin_width), np.ceil(x.max() / bin_width) + 1) * bin_width
-    fig, ax = plt.subplots(figsize=(9, 5), layout="constrained")
+    if square:  # fixed square panel of `square` pt with identical plot-area geometry for every TF
+        fig = plt.figure(figsize=(square / 72, square / 72))
+        ax = fig.add_axes([0.25, 0.20, 0.71, 0.66])
+    else:
+        fig, ax = plt.subplots(figsize=(9, 5), layout="constrained")
     if plain:
         bar_tops, _, _ = ax.hist(x, bins=bins, color=SERIES["other"])
     else:
@@ -133,15 +138,20 @@ def main(regulator: str, promoters: str, ymax: float | None, plain: bool = False
         labels_by_bin.setdefault(i, []).append(f"{e:.0f}/{b:.0f}")
 
     if pow2_x:  # data stay in log2 units; ticks are labeled 2^n
-        ax.xaxis.set_major_locator(MultipleLocator(1))
+        span = float(bins[-1] - bins[0])
+        step = max(1, int(np.ceil(span / 6))) if square else 1  # keep 2^n labels from colliding
+        ax.xaxis.set_major_locator(MultipleLocator(step))
         ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: f"$2^{{{v:.0f}}}$"))
         ax.set_xlabel("Calling Cards enrichment", color=TEXT)
     else:
         ax.set_xlabel("log2 Calling Cards enrichment", color=TEXT)
     ax.set_ylabel("Number of promoters", color=TEXT)
     title = f"{regulator} Calling Cards enrichment per gene" + ("" if plain else f" ({promoters} promoters)")
-    ax.set_title(title, color=TEXT, loc="left",
-                 pad=36 if ymax and not plain else 6)
+    if square:
+        ax.set_title(f"Calling Cards: {regulator}", color=TEXT, loc="center", pad=10)
+    else:
+        ax.set_title(title, color=TEXT, loc="left",
+                     pad=36 if ymax and not plain else 6)
     if not plain:
         ax.text(0.99, 0.62, f"{len(df):,} of {n_all:,} genes with ≥{MIN_HOPS} hop in each sample",
                 transform=ax.transAxes, ha="right", fontsize=fs(7), color=MUTED)
@@ -174,6 +184,8 @@ def main(regulator: str, promoters: str, ymax: float | None, plain: bool = False
         stem += "_logy"
     if pow2_x:
         stem += "_pow2x"
+    if square:
+        stem += f"_sq{square:g}"
     for ext in ("pdf", "png", "svg"):
         fig.savefig(out_dir / f"{stem}.{ext}", dpi=200)
     plt.close(fig)
@@ -196,8 +208,10 @@ if __name__ == "__main__":
     parser.add_argument("--bin-width", type=float, default=BIN_WIDTH, help="histogram bin width (log2 units)")
     parser.add_argument("--log-y", action="store_true", help="log2-scale y axis")
     parser.add_argument("--pow2-x", action="store_true", help="label x ticks as 2^n (enrichment, not log2)")
+    parser.add_argument("--square", type=float, default=0,
+                        help="square panel of this many pt (e.g. 400): fixed plot area, short centred title")
     parser.add_argument("--panel-sizes", action="store_true",
                         help="use the multi-panel type sizes: title 20, axis labels 18, ticks 16")
     args = parser.parse_args()
     main(args.regulator, args.promoters, args.ymax, args.plain, args.bin_width, args.log_y, args.pow2_x,
-         panel_sizes=args.panel_sizes)
+         panel_sizes=args.panel_sizes, square=args.square)

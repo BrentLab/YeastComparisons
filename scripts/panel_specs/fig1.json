@@ -11,13 +11,26 @@
  },
  "rows": [
   {
-   "height": 360,
+   "height": 400,
    "cells": [
     {
-     "file": "cc_enrichment_hist_GAT4_start_codon_500bp_plain_bin0.2_logy_pow2x.svg",
+     "file": "cc_enrichment_hist_GAT4_start_codon_500bp_plain_bin0.2_logy_pow2x_sq400.svg",
      "label": "A",
      "x": 0,
-     "w": 648
+     "w": 420,
+     "align": "top"
+    },
+    {
+     "file": "cc_enrichment_hist_GIS1_start_codon_500bp_plain_bin0.2_logy_pow2x_sq400.svg",
+     "x": 420,
+     "w": 420,
+     "align": "top"
+    },
+    {
+     "file": "cc_enrichment_hist_GZF3_start_codon_500bp_plain_bin0.2_logy_pow2x_sq400.svg",
+     "x": 840,
+     "w": 420,
+     "align": "top"
     }
    ]
   },
