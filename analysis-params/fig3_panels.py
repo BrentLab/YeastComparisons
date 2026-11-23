@@ -35,7 +35,7 @@ CI_LW, MARK_MS, RED_LW = 3.2, 10.5, 2.5
 SUB_STEP, GROUP_GAP, GAP_PT = 0.17, 0.55, 8
 WIDTH_IN = 17.5  # 1260 pt: the width of the assembled figure
 ASSAYS = ["intergenic", "kang", "mindel"]  # each compared with 500 bp (panel A)
-ROW_LABEL = {"degron": "2025 degron", "hackett": "2020 TFOE", "kemmeren": "2014 TFKO", "hu_reimand": "2007 TFKO"}
+ROW_LABEL = {"degron": "2025 degron", "hackett": "2020 ZEV", "kemmeren": "2014 TFKO", "hu_reimand": "2007 TFKO"}
 BASE = "method: promoter_enrichment vs peak_calling"
 
 
@@ -50,7 +50,8 @@ def forest(spec: dict, out: Path) -> None:
     W, H = WIDTH_IN * 72, spec["height"] * 72
     left, gap, right = 140, 60, 12
     top = 30 + (34 if spec["col_titles"] else 0)
-    bottom = 72 + (36 if spec["legend"] else 0)
+    LEGEND_Y, LEGEND_GAP = 14, 8  # pt: space under the legend, and between the x-axis label and the legend
+    bottom = 72 + (LEGEND_Y + LEGEND_GAP if spec["legend"] else 0)
     aw, ah = (W - left - gap - right) / 2, H - top - bottom
     fig = plt.figure(figsize=(WIDTH_IN, spec["height"]))
     ax_l = fig.add_axes([left / W, bottom / H, aw / W, ah / H])
@@ -90,7 +91,7 @@ def forest(spec: dict, out: Path) -> None:
     if spec["legend"]:
         handles = [Line2D([], [], color=col, marker="o", ms=MARK_MS, lw=CI_LW, mec="white", mew=1.2, label=f"top {n}")
                    for n, col in TOPN_COLOR.items()]
-        fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, 0), ncols=len(handles),
+        fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, LEGEND_Y / H), ncols=len(handles),
                    frameon=False, fontsize=TICK)
     out.mkdir(parents=True, exist_ok=True)
     for ext in ("svg", "png"):
@@ -121,7 +122,7 @@ def main(data: str) -> None:
     by_ds = pd.read_csv(root / "drop_intergenic_kang_mindel" / "contrasts_by_dataset.csv")
 
     forest(dict(
-        stem="Fig3A_promoter_decision", height=6.7, title="Promoter definition vs 500 bp", col_titles=True, legend=True,
+        stem="Fig3A_promoter_decision", height=6.50, title="Promoter definition vs 500 bp", col_titles=True, legend=True,
         groups=[group(PROMOTER_LABEL[a], all_c[all_c.contrast == f"promoter_set: 500bp vs {a}"], flip=True)
                 for a in ASSAYS],
         log=False, ticks=[0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1], xmin=0.85, xmax=1.05, xlabel="Odds ratio vs 500 bp",
@@ -130,7 +131,7 @@ def main(data: str) -> None:
     rows = [(f"{BASE}", "averaged over\nboth assays"), (f"{BASE} | ChEC", "within ChEC"),
             (f"{BASE} | ChIP-exo", "within ChIP-exo")]
     forest(dict(
-        stem="Fig3B_method_decision", height=5.9, title="Promoter enrichment vs peak calling (500 bp)",
+        stem="Fig3B_method_decision", height=5.70, title="Promoter enrichment vs peak calling (500 bp)",
         col_titles=False, legend=True,
         groups=[group(lab, c500[c500.contrast == name]) for name, lab in rows],
         log=False, ticks=[0.8, 0.9, 1, 1.1, 1.2], xmin=0.85, xmax=1.24, xlabel="Odds ratio",
@@ -142,7 +143,7 @@ def main(data: str) -> None:
     gs = [group("Pooled", pooled)] + [group(ROW_LABEL[db], ds[ds.dataset == db]) for db in ROW_LABEL
                                        if db in set(ds.dataset)]
     forest(dict(
-        stem="Fig3C_assay_decision", height=8.0, title="ChEC-seq vs ChIP-exo (500 bp, peak calling)",
+        stem="Fig3C_assay_decision", height=7.80, title="ChEC-seq vs ChIP-exo (500 bp, peak calling)",
         col_titles=False, legend=True, groups=gs,
         log=True, ticks=[0.6, 0.8, 1, 1.5, 2, 3], xmin=0.55, xmax=3.6, xlabel="Odds ratio (log scale)",
         worse="← ChIP-exo better", better="ChEC better →"), out)
