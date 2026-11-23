@@ -16,7 +16,7 @@ sys.path.insert(0, "scripts")
 import common
 
 with contextlib.redirect_stdout(io.StringIO()):
-    import shorkie_tf_overlap as o
+    import kemmeren_rossi_hackett_chao_venn as o
 
 K, R, HS = o.K_all, o.R, o.H | o.S
 names = ["Kemmeren\ndeletions", "Rossi\nChIP-exo", "Hackett + Chao\ninductions"]
