@@ -54,21 +54,24 @@
      "label": "E",
      "x": 0,
      "w": 295,
-     "align": "top"
+     "align": "top",
+     "letter_over_ylabel": true
     },
     {
      "file": "Fig2F_shared_targets_perturbation_top10.svg",
      "label": "F",
      "x": 295,
      "w": 285,
-     "align": "top"
+     "align": "top",
+     "letter_over_ylabel": true
     },
     {
      "file": "Fig2G_shared_targets_perturbation_top50.svg",
      "label": "G",
      "x": 580,
      "w": 395,
-     "align": "top"
+     "align": "top",
+     "letter_over_ylabel": true
     },
     {
      "file": "Fig2H_agreement_weighted_perturbation_hl10.svg",

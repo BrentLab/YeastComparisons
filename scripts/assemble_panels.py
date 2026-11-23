@@ -20,7 +20,8 @@ Spec (JSON)::
       ]
     }
 
-Optional cell keys: "scale"; "align" (topleft | top | center); "crop_top"/"crop_bottom" on a row; for a matplotlib panel
+Optional cell keys: "scale"; "align" (topleft | top | center); "crop_top"/"crop_bottom" on a row; for a Plotly panel "letter_over_ylabel" puts the
+panel letter over its y-axis title instead of at the cell's left edge; for a matplotlib panel
 "title_match" (start of its own title text) + "title_y" (baseline, in cell units) move that title out of the panel to a
 fixed height, centred over the cell, so it lines up with the Plotly titles beside it; "trim_top" says how much blank sits
 above the panel's real content so centring ignores it.
@@ -99,14 +100,15 @@ def split_plotly_box_fills(kids: list[ET.Element]) -> int:
     return n
 
 
-def pop_title(kids: list[ET.Element], match: str) -> str | None:
-    """Remove the matplotlib text group whose string starts with ``match``; return its text."""
+def pop_title(kids: list[ET.Element], match: str) -> tuple[str, float] | None:
+    """Remove the matplotlib text group whose string starts with ``match``; return (text, centre x)."""
     for parent in [e for k in kids for e in k.iter()]:
         for el in list(parent):
             txt = "".join(el.itertext()).strip()
             if el.tag == f"{{{SVG}}}g" and txt.startswith(match) and re.search(r"text_\d+$", el.get("id") or ""):
                 parent.remove(el)
-                return txt
+                node = next(el.iter(f"{{{SVG}}}text"), None)
+                return txt, float(node.get("x", 0)) if node is not None else 0.0
     return None
 
 
@@ -145,10 +147,12 @@ def assemble(spec: dict, out: Path) -> dict:
             x0 = pad + float(cell["x"])
             cw = float(cell.get("w", width / len(row["cells"])))
             moved_title = None
+            ytx = None
             if "file" in cell:
                 kids, pw, ph = load_panel(base / cell["file"], f"r{r}c{c}_")
                 if cell.get("title_match"):
                     moved_title = pop_title(kids, cell["title_match"])
+                ytx = re.search(r'class="ytitle"[^>]*?\sx="([\d.]+)"', (base / cell["file"]).read_text())
             else:  # letter only, for sub-panels that live inside another panel's file
                 kids, pw, ph = [], 0.0, 0.0
             s = float(cell.get("scale", 1.0))
@@ -188,7 +192,7 @@ def assemble(spec: dict, out: Path) -> dict:
                     f"{{{SVG}}}text",
                     {
                         "id": f'title-{cell.get("label", r * 10 + c)}',
-                        "x": f"{x0 + cw / 2:.2f}",
+                        "x": f"{x0 + ox + moved_title[1] * s:.2f}",  # centred over the panel's own axes
                         "y": f'{y + band + float(cell["title_y"]):.2f}',
                         "text-anchor": "middle",
                         "font-family": "Arial",
@@ -196,14 +200,14 @@ def assemble(spec: dict, out: Path) -> dict:
                         "fill": "#000000",
                     },
                 )
-                t.text = moved_title
+                t.text = moved_title[0]
                 body.append(t)
             if cell.get("label"):
                 t = ET.Element(
                     f"{{{SVG}}}text",
                     {
                         "id": f'letter-{cell["label"]}',
-                        "x": f'{x0 + let["dx"]:.2f}',
+                        "x": f'{x0 + (ox + float(ytx.group(1)) - 13 if cell.get("letter_over_ylabel") and ytx else let["dx"]):.2f}',
                         "y": f'{y + let["dy"]:.2f}',
                         "font-family": "Arial",
                         "font-size": str(let["size"]),
