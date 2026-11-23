@@ -11,14 +11,14 @@
  },
  "rows": [
   {
-   "height": 400,
+   "height": 420,
    "cells": [
     {
      "file": "Fig2A_venn_binding_YJL110C_top10.svg",
      "label": "A",
      "x": 0,
      "w": 295,
-     "align": "top"
+     "align": "center"
     },
     {
      "file": "Fig2B_shared_targets_binding_top10.svg",
@@ -44,7 +44,7 @@
    ]
   },
   {
-   "height": 400,
+   "height": 420,
    "cells": [
     {
      "file": "Fig2E_agreement_weighted_binding_hl50.svg",
