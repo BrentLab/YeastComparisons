@@ -20,6 +20,11 @@ Spec (JSON)::
       ]
     }
 
+Optional cell keys: "scale"; "align" (topleft | top | center); "crop_top"/"crop_bottom" on a row; for a matplotlib panel
+"title_match" (start of its own title text) + "title_y" (baseline, in cell units) move that title out of the panel to a
+fixed height, centred over the cell, so it lines up with the Plotly titles beside it; "trim_top" says how much blank sits
+above the panel's real content so centring ignores it.
+
 Conventions (see notes/assemble-panels-log.md for why):
 
 * **User units are 1:1 with each panel's own viewBox** (scale 1 unless "scale" is given), so type
@@ -94,6 +99,17 @@ def split_plotly_box_fills(kids: list[ET.Element]) -> int:
     return n
 
 
+def pop_title(kids: list[ET.Element], match: str) -> str | None:
+    """Remove the matplotlib text group whose string starts with ``match``; return its text."""
+    for parent in [e for k in kids for e in k.iter()]:
+        for el in list(parent):
+            txt = "".join(el.itertext()).strip()
+            if el.tag == f"{{{SVG}}}g" and txt.startswith(match) and re.search(r"text_\d+$", el.get("id") or ""):
+                parent.remove(el)
+                return txt
+    return None
+
+
 def panel_size(root: ET.Element) -> tuple[float, float]:
     """Panel size in its own user units (the viewBox, else width/height)."""
     vb = root.get("viewBox")
@@ -128,15 +144,19 @@ def assemble(spec: dict, out: Path) -> dict:
         for c, cell in enumerate(row["cells"]):
             x0 = pad + float(cell["x"])
             cw = float(cell.get("w", width / len(row["cells"])))
+            moved_title = None
             if "file" in cell:
                 kids, pw, ph = load_panel(base / cell["file"], f"r{r}c{c}_")
+                if cell.get("title_match"):
+                    moved_title = pop_title(kids, cell["title_match"])
             else:  # letter only, for sub-panels that live inside another panel's file
                 kids, pw, ph = [], 0.0, 0.0
             s = float(cell.get("scale", 1.0))
             sw, sh = pw * s, ph * s
             align = cell.get("align", "topleft")
             ox = {"topleft": 0.0, "top": (cw - sw) / 2, "center": (cw - sw) / 2}[align]
-            oy = {"topleft": 0.0, "top": 0.0, "center": (height - sh) / 2}[align] - crop_top
+            trim = float(cell.get("trim_top", 0))  # blank at the top of the panel to ignore when centring
+            oy = {"topleft": 0.0, "top": 0.0, "center": (height - (sh - trim * s)) / 2 - trim * s}[align] - crop_top
             if sw > cw + 0.5 or sh > height + 0.5:
                 report.setdefault("overflow", []).append(
                     f'{cell["file"]}: {sw:.0f}x{sh:.0f} exceeds cell {cw:.0f}x{height:.0f}'
@@ -163,6 +183,21 @@ def assemble(spec: dict, out: Path) -> dict:
                 outer = ET.Element(f"{{{SVG}}}g", {"clip-path": f"url(#{cid})"})
                 outer.append(g)
                 body.append(outer)
+            if moved_title:
+                t = ET.Element(
+                    f"{{{SVG}}}text",
+                    {
+                        "id": f'title-{cell.get("label", r * 10 + c)}',
+                        "x": f"{x0 + cw / 2:.2f}",
+                        "y": f'{y + band + float(cell["title_y"]):.2f}',
+                        "text-anchor": "middle",
+                        "font-family": "Arial",
+                        "font-size": str(cell.get("title_size", 20)),
+                        "fill": "#000000",
+                    },
+                )
+                t.text = moved_title
+                body.append(t)
             if cell.get("label"):
                 t = ET.Element(
                     f"{{{SVG}}}text",

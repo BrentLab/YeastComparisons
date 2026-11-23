@@ -18,7 +18,10 @@
      "label": "A",
      "x": 0,
      "w": 295,
-     "align": "center"
+     "align": "center",
+     "title_match": "Binding:",
+     "title_y": 22.5,
+     "trim_top": 26
     },
     {
      "file": "Fig2B_shared_targets_binding_top10.svg",
