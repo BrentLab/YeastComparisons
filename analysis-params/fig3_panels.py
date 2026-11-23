@@ -6,7 +6,7 @@ C: ChEC-seq vs ChIP-exo (500 bp, peak calling; pooled and per perturbation datas
 
 Same data and drawing as fig_promoter_decision.py / fig_method_decision.py / fig_assay_decision.py, with the
 choices made for assembling the figure: one title per panel; the Relaxed/Stringent column headings only on
-panel A (the columns line up down the page); the top-N legend only under the last panel. Panels are drawn
+panel A (the columns line up down the page); the top-N legend under every panel (so each panel stands alone). Panels are drawn
 at the final page width in points (17.5 in = 1260 pt), so type sizes in the assembled figure equal the sizes here.
 
 Usage: uv run analysis-params/fig3_panels.py [--data v2h30matched]
@@ -85,7 +85,7 @@ def forest(spec: dict, out: Path) -> None:
                     va="bottom", color="black", fontsize=TITLE)
         for txt, sign, ha in ((spec["better"], 1, "left"), (spec["worse"], -1, "right")):
             ax.annotate(txt, xy=(1, 0.01), xycoords=ax.get_xaxis_transform(), xytext=(sign * GAP_PT, 0),
-                        textcoords="offset points", ha=ha, va="bottom", color="#ff0000", fontsize=TICK, zorder=5)
+                        textcoords="offset points", ha=ha, va="bottom", color="#ff0000", fontsize=LABEL, zorder=5)
     fig.text(0.5, 1 - 14 / H, spec["title"], ha="center", va="center", color="black", fontsize=TITLE)
     if spec["legend"]:
         handles = [Line2D([], [], color=col, marker="o", ms=MARK_MS, lw=CI_LW, mec="white", mew=1.2, label=f"top {n}")
@@ -121,7 +121,7 @@ def main(data: str) -> None:
     by_ds = pd.read_csv(root / "drop_intergenic_kang_mindel" / "contrasts_by_dataset.csv")
 
     forest(dict(
-        stem="Fig3A_promoter_decision", height=6.2, title="Promoter definition vs 500 bp", col_titles=True, legend=False,
+        stem="Fig3A_promoter_decision", height=6.7, title="Promoter definition vs 500 bp", col_titles=True, legend=True,
         groups=[group(PROMOTER_LABEL[a], all_c[all_c.contrast == f"promoter_set: 500bp vs {a}"], flip=True)
                 for a in ASSAYS],
         log=False, ticks=[0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1], xmin=0.85, xmax=1.05, xlabel="Odds ratio vs 500 bp",
@@ -130,8 +130,8 @@ def main(data: str) -> None:
     rows = [(f"{BASE}", "averaged over\nboth assays"), (f"{BASE} | ChEC", "within ChEC"),
             (f"{BASE} | ChIP-exo", "within ChIP-exo")]
     forest(dict(
-        stem="Fig3B_method_decision", height=5.4, title="Promoter enrichment vs peak calling (500 bp)",
-        col_titles=False, legend=False,
+        stem="Fig3B_method_decision", height=5.9, title="Promoter enrichment vs peak calling (500 bp)",
+        col_titles=False, legend=True,
         groups=[group(lab, c500[c500.contrast == name]) for name, lab in rows],
         log=False, ticks=[0.8, 0.9, 1, 1.1, 1.2], xmin=0.85, xmax=1.24, xlabel="Odds ratio",
         worse="← peak calling better", better="enrichment better →"), out)
