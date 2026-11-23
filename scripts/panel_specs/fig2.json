@@ -1,0 +1,80 @@
+{
+ "dir": "/Users/brent/Library/CloudStorage/OneDrive-WashingtonUniversityinSt.Louis/Publishing/Comparisons 2026/Figures/Raw Final",
+ "width": 1260,
+ "pad": 8,
+ "band": 0,
+ "letter": {
+  "size": 22,
+  "weight": "bold",
+  "dx": 3,
+  "dy": 22
+ },
+ "rows": [
+  {
+   "height": 400,
+   "cells": [
+    {
+     "file": "Fig2A_venn_binding_YJL110C_top10.svg",
+     "label": "A",
+     "x": 0,
+     "w": 285,
+     "align": "top"
+    },
+    {
+     "file": "Fig2B_shared_targets_binding_top10.svg",
+     "label": "B",
+     "x": 285,
+     "w": 285,
+     "align": "top"
+    },
+    {
+     "file": "Fig2C_agreement_curve_binding_YJL110C.svg",
+     "label": "C",
+     "x": 570,
+     "w": 405,
+     "align": "top"
+    },
+    {
+     "file": "Fig2D_agreement_weighted_binding_hl10.svg",
+     "label": "D",
+     "x": 975,
+     "w": 285,
+     "align": "top"
+    }
+   ]
+  },
+  {
+   "height": 400,
+   "cells": [
+    {
+     "file": "Fig2E_agreement_weighted_binding_hl50.svg",
+     "label": "E",
+     "x": 0,
+     "w": 315,
+     "align": "top"
+    },
+    {
+     "file": "Fig2F_shared_targets_perturbation_top10.svg",
+     "label": "F",
+     "x": 315,
+     "w": 315,
+     "align": "top"
+    },
+    {
+     "file": "Fig2G_shared_targets_perturbation_top50.svg",
+     "label": "G",
+     "x": 630,
+     "w": 315,
+     "align": "top"
+    },
+    {
+     "file": "Fig2H_agreement_weighted_perturbation_hl10.svg",
+     "label": "H",
+     "x": 945,
+     "w": 315,
+     "align": "top"
+    }
+   ]
+  }
+ ]
+}
