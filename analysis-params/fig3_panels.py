@@ -2,7 +2,7 @@
 
 A: promoter definition vs 500 bp (all four definitions, pooled model "all")
 B: promoter enrichment vs peak calling (500 bp only; averaged over assays and within each assay)
-C: ChEC-seq vs ChIP-exo (500 bp, peak calling; pooled and per perturbation dataset)
+C: ChEC-seq vs ChIP-exo (500 bp, promoter enrichment ranked by Poisson p-value; pooled and per perturbation dataset)
 
 Same data and drawing as fig_promoter_decision.py / fig_method_decision.py / fig_assay_decision.py, with the
 choices made for assembling the figure: one title per panel; the Relaxed/Stringent column headings only on
@@ -37,6 +37,7 @@ WIDTH_IN = 17.5  # 1260 pt: the width of the assembled figure
 ASSAYS = ["intergenic", "kang", "mindel"]  # each compared with 500 bp (panel A)
 ROW_LABEL = {"degron": "2025 degron", "hackett": "2020 ZEV", "kemmeren": "2014 TFKO", "hu_reimand": "2007 TFKO"}
 BASE = "method: promoter_enrichment vs peak_calling"
+ASSAY_METHOD = "promoter_enrichment"  # method for panel C. Promoter enrichment (ranked by -log Poisson p) is at least as good as peak calling (panel B)
 
 
 def forest(spec: dict, out: Path) -> None:
@@ -125,7 +126,7 @@ def main(data: str) -> None:
         stem="Fig3A_promoter_decision", height=6.50, title="Promoter definition vs 500 bp", col_titles=True, legend=True,
         groups=[group(PROMOTER_LABEL[a], all_c[all_c.contrast == f"promoter_set: 500bp vs {a}"], flip=True)
                 for a in ASSAYS],
-        log=False, ticks=[0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1], xmin=0.85, xmax=1.05, xlabel="Odds ratio vs 500 bp",
+        log=False, ticks=[0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1], xmin=0.85, xmax=1.12, xlabel="Odds ratio vs 500 bp",
         worse="← worse than 500 bp", better="better than 500 bp →"), out)
 
     rows = [(f"{BASE}", "averaged over\nboth assays"), (f"{BASE} | ChEC", "within ChEC"),
@@ -137,13 +138,13 @@ def main(data: str) -> None:
         log=False, ticks=[0.8, 0.9, 1, 1.1, 1.2], xmin=0.85, xmax=1.24, xlabel="Odds ratio",
         worse="← peak calling better", better="enrichment better →"), out)
 
-    contrast = "assay: ChEC vs ChIP-exo | peak_calling"
+    contrast = f"assay: ChEC vs ChIP-exo | {ASSAY_METHOD}"
     pooled = c500[c500.contrast == contrast]
     ds = by_ds[by_ds.contrast == contrast]
     gs = [group("Pooled", pooled)] + [group(ROW_LABEL[db], ds[ds.dataset == db]) for db in ROW_LABEL
                                        if db in set(ds.dataset)]
     forest(dict(
-        stem="Fig3C_assay_decision", height=7.80, title="ChEC-seq vs ChIP-exo (500 bp, peak calling)",
+        stem="Fig3C_assay_decision", height=7.80, title="ChEC-seq vs ChIP-exo (500 bp, promoter enrichment)",
         col_titles=False, legend=True, groups=gs,
         log=True, ticks=[0.6, 0.8, 1, 1.5, 2, 3], xmin=0.55, xmax=3.6, xlabel="Odds ratio (log scale)",
         worse="← ChIP-exo better", better="ChEC better →"), out)
