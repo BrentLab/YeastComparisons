@@ -100,6 +100,9 @@ DATA = {
     # as v2matched, but Hackett at 30 min (the app's default since 2026-10-09) instead of 45
     "v2h30matched": dict(file="method_promoter_lm_data_v2_h30_matched.csv",
                          results=RESULTS / "v2_h30_matched", duplicate_slices=[]),
+    # as v2h30matched, but one probe row per (sample, TF, gene) in the perturbation data (strongest effect kept)
+    "v2h30dedupmatched": dict(file="method_promoter_lm_data_v2_h30_dedup_matched.csv",
+                              results=RESULTS / "v2_h30_dedup_matched", duplicate_slices=[]),
     "v2matched_sum": dict(file="method_promoter_lm_data_v2_matched_sum.csv",
                           results=RESULTS / "v2_matched_sum", duplicate_slices=[]),
 }
@@ -384,7 +387,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--drop", nargs="*", default=[], choices=list(FACTOR_OF),
                     help="levels to remove before fitting")
-    ap.add_argument("--data", default="v2h30matched", choices=list(DATA), help="input data version")
+    ap.add_argument("--data", default="v2h30dedupmatched", choices=list(DATA), help="input data version")
     ap.add_argument("--min-list-fraction", type=float, default=0.0,
                     help="drop top-N lists with n < this x N (and the paired list); outputs go to "
                          "<results>/minlist<f>/")

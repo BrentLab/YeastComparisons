@@ -36,6 +36,8 @@ DIRS = {"v1": (HERE / "results" / "pooled", HERE / "figures" / "pooled"),
                       HERE / "figures" / "v2_matched" / "pooled"),
         "v2h30matched": (HERE / "results" / "v2_h30_matched" / "pooled",
                          HERE / "figures" / "v2_h30_matched" / "pooled"),
+        "v2h30dedupmatched": (HERE / "results" / "v2_h30_dedup_matched" / "pooled",
+                             HERE / "figures" / "v2_h30_dedup_matched" / "pooled"),
         "v2matched_sum": (HERE / "results" / "v2_matched_sum" / "pooled",
                           HERE / "figures" / "v2_matched_sum" / "pooled")}
 TOPN_COLOR = {10: "#6da7ec", 25: "#3987e5", 50: "#256abf", 75: "#184f95", 100: "#0d366b"}

@@ -94,7 +94,7 @@ from tfbpshiny.utils.vdb_init import DEFAULT_DATASET_FILTERS, DEFAULT_RESPONSIVE
 #: (tfbpshiny d92a745's default); HACKETT_TIME=45 rebuilds that. Non-45 outputs get the suffix
 #: _h<time> (so the default files are *_v2_h30*), and the 45-minute files keep their old names.
 HACKETT_TIME = float(os.environ.get("HACKETT_TIME", "30"))
-SUFFIX = "" if HACKETT_TIME == 45 else f"_h{HACKETT_TIME:g}"
+SUFFIX = ("" if HACKETT_TIME == 45 else f"_h{HACKETT_TIME:g}") + os.environ.get("OUT_TAG", "")  # OUT_TAG=_dedup: separate files
 DEFAULT_DATASET_FILTERS["hackett"]["time"]["value"] = [HACKETT_TIME]  # mutated in place, as below
 
 CONFIG_PATH = TFBPSHINY / "tfbpshiny" / "brentlab_yeast_collection.yaml"

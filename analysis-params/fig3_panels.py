@@ -9,7 +9,7 @@ choices made for assembling the figure: one title per panel; the Relaxed/Stringe
 panel A (the columns line up down the page); the top-N legend under every panel (so each panel stands alone). Panels are drawn
 at the final page width in points (17.5 in = 1260 pt), so type sizes in the assembled figure equal the sizes here.
 
-Usage: uv run analysis-params/fig3_panels.py [--data v2h30matched]
+Usage: uv run analysis-params/fig3_panels.py [--data v2h30dedupmatched]
 Output: analysis-params/figures/<data dir>/fig3_panels/Fig3{A,B,C}_*.svg (and .png)
 """
 
@@ -151,5 +151,5 @@ def main(data: str) -> None:
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--data", default="v2h30matched", choices=list(DIRS))
+    ap.add_argument("--data", default="v2h30dedupmatched", choices=list(DIRS))
     main(ap.parse_args().data)

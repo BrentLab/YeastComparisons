@@ -1,0 +1,50 @@
+{
+ "dir": "/Users/brent/Library/CloudStorage/OneDrive-WashingtonUniversityinSt.Louis/Publishing/Comparisons 2026/Figures/Raw Final",
+ "width": 1260,
+ "pad": 8,
+ "band": 0,
+ "letter": {
+  "size": 22,
+  "weight": "bold",
+  "dx": 3,
+  "dy": 22
+ },
+ "rows": [
+  {
+   "height": 468.0,
+   "cells": [
+    {
+     "file": "Fig3A_promoter_decision_pre-dedup.svg",
+     "label": "A",
+     "x": 0,
+     "w": 1260,
+     "align": "topleft"
+    }
+   ]
+  },
+  {
+   "height": 410.40000000000003,
+   "cells": [
+    {
+     "file": "Fig3B_method_decision_pre-dedup.svg",
+     "label": "B",
+     "x": 0,
+     "w": 1260,
+     "align": "topleft"
+    }
+   ]
+  },
+  {
+   "height": 561.6,
+   "cells": [
+    {
+     "file": "Fig3C_assay_decision_pre-dedup.svg",
+     "label": "C",
+     "x": 0,
+     "w": 1260,
+     "align": "topleft"
+    }
+   ]
+  }
+ ]
+}
