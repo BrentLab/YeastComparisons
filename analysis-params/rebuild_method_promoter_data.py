@@ -52,8 +52,10 @@ import pandas as pd
 #: tfbpshiny source tree whose code builds the data. v2 was built with commit d92a745 (2026-10-07);
 #: point TFBPSHINY_SRC at a checkout/archive of that commit to reproduce it exactly
 #: (e.g. `git -C tfbpshiny archive d92a745 | tar -x -C <dir>`). Run with tfbpshiny's .venv python.
-#: Default: the pinned copy at data/tfbpshiny_d92a745 if present, else the live checkout.
-_PINNED = Path(__file__).resolve().parent.parent / "data" / "tfbpshiny_d92a745"
+#: Default: the pinned copy at data/tfbpshiny_d92a745_dedup if present, else the live checkout. That copy is tfbpshiny at
+#: d92a745 plus pinned_app_dedup.patch (one row per sample/regulator/target in the perturbation stage); build it with
+#:   git -C tfbpshiny archive d92a745 | tar -x -C data/tfbpshiny_d92a745_dedup && patch -p1 -d data/tfbpshiny_d92a745_dedup < analysis-params/pinned_app_dedup.patch
+_PINNED = Path(__file__).resolve().parent.parent / "data" / "tfbpshiny_d92a745_dedup"
 TFBPSHINY = Path(os.environ.get("TFBPSHINY_SRC",
                                 _PINNED if _PINNED.exists() else "/Users/brent/D/Projects/tfbpshiny"))
 HERE = Path(__file__).resolve().parent
@@ -72,6 +74,7 @@ from tfbpshiny.materialize.comparison.method_promoter_model import (  # noqa: E4
     resolve_panel_cells,
 )
 from tfbpshiny.materialize.comparison.topn import (  # noqa: E402
+    BINDING_TOPN_CONFIGS,
     PERTURBATION_DATASET_COLUMNS,
     perturbation_stage_sql,
 )
@@ -96,6 +99,25 @@ from tfbpshiny.utils.vdb_init import DEFAULT_DATASET_FILTERS, DEFAULT_RESPONSIVE
 HACKETT_TIME = float(os.environ.get("HACKETT_TIME", "30"))
 SUFFIX = ("" if HACKETT_TIME == 45 else f"_h{HACKETT_TIME:g}") + os.environ.get("OUT_TAG", "")  # OUT_TAG=_dedup: separate files
 DEFAULT_DATASET_FILTERS["hackett"]["time"]["value"] = [HACKETT_TIME]  # mutated in place, as below
+
+#: Ranking of the promoter-enrichment datasets (Rossi and Mahendrawada ChEC-seq annotated-feature configs, i.e. every
+#: dataset with a rank_col of enrichment in the pinned app). Default pvalue (2026-11-30): rank by the
+#: Poisson p-value of the promoter's signal, as -log_poisson_pval (the log column is computed in log space and is
+#: finite for every row, so it keeps full resolution where the linear p-value underflows). ENRICHMENT_RANKING=score
+#: gives the earlier ranking by the raw enrichment score (outputs then get the suffix _enrscore). Peak-calling datasets,
+#: Calling Cards and Harbison are untouched. The dict is mutated in place, so build_matched_length.py (which imports this
+#: module) sees the same ranking.
+ENRICHMENT_RANKING = os.environ.get("ENRICHMENT_RANKING", "pvalue")
+assert ENRICHMENT_RANKING in ("pvalue", "score"), ENRICHMENT_RANKING
+PROMOTER_ENRICHMENT_DBS = ("chec_m2025", "chec_m2025_mindel", "chec_m2025_500bp", "chec_m2025_intergenic",
+                           "rossi", "rossi_mindel", "rossi_500bp", "rossi_intergenic")
+for _db in PROMOTER_ENRICHMENT_DBS:
+    if ENRICHMENT_RANKING == "pvalue":
+        BINDING_TOPN_CONFIGS[_db].update(rank_col="log_poisson_pval", rank_asc=True)
+    else:
+        BINDING_TOPN_CONFIGS[_db].update(rank_col="enrichment", rank_asc=False)
+if ENRICHMENT_RANKING == "score":
+    SUFFIX += "_enrscore"
 
 CONFIG_PATH = TFBPSHINY / "tfbpshiny" / "brentlab_yeast_collection.yaml"
 OUTPUT_CSV = HERE / f"method_promoter_lm_data_v2{SUFFIX}.csv"

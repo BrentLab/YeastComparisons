@@ -1,0 +1,15 @@
+--- a/tfbpshiny/materialize/comparison/topn.py	2026-10-07 14:25:11
++++ b/tfbpshiny/materialize/comparison/topn.py	2026-11-30 10:17:24
+@@ -769,6 +769,12 @@
+         p.{effect_col}       AS effect,
+         {pvalue_expr}::DOUBLE AS pvalue
+     FROM {perturbation_view} p
++    QUALIFY ROW_NUMBER() OVER (
++        PARTITION BY p.sample_id, p.regulator_locus_tag, p.target_locus_tag
++        ORDER BY ABS(p.{effect_col}) DESC NULLS LAST,
++                 {pvalue_expr} ASC NULLS LAST,
++                 p.{effect_col} DESC NULLS LAST
++    ) = 1
+     """
+     return sql, {}
+ 

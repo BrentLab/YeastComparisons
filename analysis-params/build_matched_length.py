@@ -110,12 +110,14 @@ def ranked_genes(vdb, conn, registry_df, b_db, universe, regs) -> pd.DataFrame:
                                     binding_dedup_cte=cfg.get("binding_dedup_cte", ""),
                                     target_universe=universe, no_signal_value=cfg.get("no_signal_value"))
     b = vdb._conn.execute(sql, params).df()
-    assert not cfg["rank_asc"]
     ids = _allowed_sample_ids(conn, registry_df, b_db)
     if ids is not None:
         b = b[b.binding_sample_id.isin({str(i) for i in ids})]
     b = b[b.regulator_locus_tag.isin(regs) & (b.regulator_locus_tag != b.target_locus_tag)]
-    return b.rename(columns={"rank_value": "score"})
+    b = b.rename(columns={"rank_value": "score"})
+    if cfg["rank_asc"]:  # p-value style ranking (smaller = better): the matching code ranks a descending score
+        b = b.assign(score=-b.score.astype(float))
+    return b
 
 
 def rank_within(b: pd.DataFrame) -> pd.DataFrame:
