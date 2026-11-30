@@ -11,7 +11,9 @@ dependencies = [
     "pandas>=3.0.6",
     "polars>=1.44.2",
     "pyarrow>=25.0.1",
+    "pyfixest>=0.60.0",
     "pyyaml>=6.0.3",
     "scipy>=1.18.1",
     "seaborn>=0.13.2",
+    "statsmodels>=0.15.0",
 ]

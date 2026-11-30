@@ -1,0 +1,401 @@
+perturbation_db,top_n,criteria,kind,factor,level,vs,assay,method,promoter_set,contrast,log_or,se,ci_lo,ci_hi,p
+degron,10,Relaxed,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+degron,10,Relaxed,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.1338956978936307,0.09264173700665741,-0.31547350242667926,0.047682106639417826,0.14837183345110655
+degron,10,Relaxed,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.4230646010851775,0.14993048055732605,0.12920085919281848,0.7169283429775366,0.0047764115041502575
+degron,10,Relaxed,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.1811938973178968,0.18845358654486905,-0.1881751323100465,0.5505629269458401,0.33631209579668153
+degron,10,Relaxed,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.36907709814835254,0.15363505408796235,0.06795239213594634,0.6702018041607587,0.016292454632365647
+degron,10,Relaxed,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.4230646010851775,0.14993048055732605,0.12920085919281848,0.7169283429775366,0.0047764115041502575
+degron,10,Relaxed,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.3150895952115275,0.1800004676689581,-0.03771132141963035,0.6678905118426854,0.08003324596327585
+degron,10,Relaxed,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.18788320083045573,0.08166530963187152,-0.3479472077089239,-0.027819193951987564,0.021411487367225254
+degron,10,Relaxed,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.1338956978936307,0.09264173700665741,-0.31547350242667926,0.047682106639417826,0.14837183345110655
+degron,10,Relaxed,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.2418707037672807,0.11148009611989194,-0.4603716921622689,-0.023369715372292488,0.030034789685754244
+degron,10,Stringent,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+degron,10,Stringent,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.21998660629225958,0.14754150748681463,-0.5091679609664163,0.0691947483818971,0.13595754697459903
+degron,10,Stringent,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.2466777483799233,0.20083168275366536,-0.1469523498172608,0.6403078465771074,0.21934148548174415
+degron,10,Stringent,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.05334257374014295,0.23621153038984308,-0.4096320258239495,0.5163171733042353,0.8213371867174969
+degron,10,Stringent,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.26000346420616294,0.21048832719083743,-0.15255365708787844,0.6725605855002044,0.2167414388060528
+degron,10,Stringent,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.2466777483799233,0.20083168275366536,-0.1469523498172608,0.6403078465771074,0.21934148548174415
+degron,10,Stringent,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.27332918003240253,0.2475346898873032,-0.21183881214671174,0.7584971722115168,0.2695039798083376
+degron,10,Stringent,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.20666089046601996,0.10105214208397326,-0.40472308895060755,-0.008598691981432371,0.040845824831721694
+degron,10,Stringent,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.21998660629225958,0.14754150748681463,-0.5091679609664163,0.0691947483818971,0.13595754697459903
+degron,10,Stringent,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.19333517463978034,0.10793836267108865,-0.4048943654751141,0.018224016195553416,0.0732671816962597
+degron,25,Relaxed,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+degron,25,Relaxed,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.08302541745875887,0.06209234162987699,-0.20472640705331777,0.03867557213580003,0.18118081220661608
+degron,25,Relaxed,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.1932237941878908,0.10830487649124883,-0.019053763734956902,0.40550135211073846,0.07441182152520684
+degron,25,Relaxed,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.1273510718389389,0.1164266526305083,-0.10084516731685736,0.35554731099473513,0.27402914316375837
+degron,25,Relaxed,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.2018001417427943,0.10585554854431638,-0.005676733404065798,0.40927701688965434,0.05660185110771861
+degron,25,Relaxed,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.1932237941878908,0.10830487649124883,-0.019053763734956902,0.40550135211073846,0.07441182152520684
+degron,25,Relaxed,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.21037648929769776,0.11716141281166233,-0.019259879813160408,0.4400128584085559,0.07255617744488604
+degron,25,Relaxed,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.07444906990385539,0.046481664888713026,-0.1655531330857329,0.01665499327802214,0.10922488170478159
+degron,25,Relaxed,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.08302541745875887,0.06209234162987699,-0.20472640705331777,0.03867557213580003,0.18118081220661608
+degron,25,Relaxed,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.06587272234895189,0.059258586391720915,-0.1820195516767249,0.050274106978821106,0.2663038013605593
+degron,25,Stringent,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+degron,25,Stringent,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",0.026470574516533188,0.07384369703815442,-0.11826307167824947,0.17120422071131586,0.7199933936274376
+degron,25,Stringent,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.056108143877157214,0.14288602489010782,-0.2239484649074541,0.33616475266176854,0.6945576038602244
+degron,25,Stringent,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.045828096194585166,0.14392168127867153,-0.236258399111611,0.32791459150078134,0.7501634475412524
+degron,25,Stringent,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.0377328327776046,0.13914443663383852,-0.23499026302471893,0.3104559285799281,0.7862545597229688
+degron,25,Stringent,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.056108143877157214,0.14288602489010782,-0.2239484649074541,0.33616475266176854,0.6945576038602244
+degron,25,Stringent,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.019357521678051978,0.15329995456942058,-0.28111038927801235,0.31982543263411634,0.8995164656438451
+degron,25,Stringent,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,0.00809526341698057,0.05046909468273623,-0.09082416216118244,0.10701468899514358,0.8725656676425645
+degron,25,Stringent,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,0.026470574516533188,0.07384369703815442,-0.11826307167824947,0.17120422071131586,0.7199933936274376
+degron,25,Stringent,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.010280047682572048,0.06954359159199046,-0.14658548720287334,0.12602539183772926,0.8824835315923926
+degron,50,Relaxed,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+degron,50,Relaxed,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.12331405488659383,0.04066079262070593,-0.20300920842317746,-0.0436189013500102,0.0024233556040147183
+degron,50,Relaxed,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.18627846243665064,0.09259900080483721,0.004784420859169719,0.36777250401413153,0.044254928136801715
+degron,50,Relaxed,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.12460316084042378,0.09870061864752931,-0.06885005170873368,0.31805637338958126,0.20679213648897976
+degron,50,Relaxed,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.2170978390818341,0.09338865728411536,0.034056070804968,0.40013960735870024,0.02008959590751643
+degron,50,Relaxed,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.18627846243665064,0.09259900080483721,0.004784420859169719,0.36777250401413153,0.044254928136801715
+degron,50,Relaxed,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.2479172157270176,0.09938254073313262,0.05312743589007768,0.44270699556395754,0.012610802222519696
+degron,50,Relaxed,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.09249467824141033,0.029846513199519236,-0.15099384411246802,-0.03399551237035263,0.0019416768961129335
+degron,50,Relaxed,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.12331405488659383,0.04066079262070593,-0.20300920842317746,-0.0436189013500102,0.0024233556040147183
+degron,50,Relaxed,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.06167530159622686,0.03371810163341345,-0.12776278079771722,0.004412177605263495,0.06737786884426814
+degron,50,Stringent,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+degron,50,Stringent,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.00311884457357961,0.05082895737234612,-0.102743601023378,0.09650591187621878,0.9510728249674187
+degron,50,Stringent,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.018369274677199284,0.130607229938133,-0.2376208960015414,0.27435944535594,0.8881502707325194
+degron,50,Stringent,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.027376030096766035,0.13994305822920058,-0.24691236403246708,0.30166442422599915,0.8449055407466997
+degron,50,Stringent,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.024432074673772466,0.12581234877471856,-0.2221601289246759,0.2710242782722208,0.8460235363035506
+degron,50,Stringent,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.018369274677199284,0.130607229938133,-0.2376208960015414,0.27435944535594,0.8881502707325194
+degron,50,Stringent,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.030494874670345645,0.1281379695136203,-0.22065554557635017,0.2816452949170415,0.8118929704238222
+degron,50,Stringent,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,0.0029439554229935706,0.03891778774670697,-0.0733349085605521,0.07922281940653923,0.9397011382169975
+degron,50,Stringent,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.00311884457357961,0.05082895737234612,-0.102743601023378,0.09650591187621878,0.9510728249674187
+degron,50,Stringent,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,0.009006755419566751,0.04759935959021576,-0.08428798937725614,0.10230150021638963,0.8499203173719618
+degron,75,Relaxed,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+degron,75,Relaxed,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.10488216382932386,0.04054970698958942,-0.18435958952891912,-0.0254047381297286,0.00969537649782506
+degron,75,Relaxed,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.1877231885108762,0.08942212779852128,0.012455818025774473,0.3629905589959779,0.03579113767338409
+degron,75,Relaxed,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.14488499323287352,0.09851817105968072,-0.048210622044100704,0.33798060850984774,0.14138786829080568
+degron,75,Relaxed,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.21874517278653677,0.09121790330227034,0.0399580823140869,0.3975322632589866,0.01648257580060219
+degron,75,Relaxed,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.1877231885108762,0.08942212779852128,0.012455818025774473,0.3629905589959779,0.03579113767338409
+degron,75,Relaxed,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.24976715706219738,0.09921629759546295,0.05530321377508998,0.4442311003493048,0.01182243571513087
+degron,75,Relaxed,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.07386017955366325,0.03175272503008723,-0.13609552061263422,-0.011624838494692286,0.0200129379632688
+degron,75,Relaxed,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.10488216382932386,0.04054970698958942,-0.18435958952891912,-0.0254047381297286,0.00969537649782506
+degron,75,Relaxed,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.04283819527800267,0.03963547955522877,-0.12052373520625105,0.03484734465024571,0.27978419167476776
+degron,75,Stringent,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+degron,75,Stringent,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",0.04118415000305711,0.05323475088389727,-0.06315596172938154,0.14552426173549576,0.4391479628297672
+degron,75,Stringent,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",-0.0013646458058511383,0.11880116874765978,-0.2342149365512643,0.23148564493956203,0.9908350575434165
+degron,75,Stringent,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",-0.014842811311297721,0.13662058561110657,-0.2826191591090666,0.25293353648647116,0.9134859958973021
+degron,75,Stringent,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,-0.028695803560102987,0.12046183053798709,-0.2648009914145577,0.2074093842943517,0.811714417041562
+degron,75,Stringent,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,-0.0013646458058511383,0.11880116874765978,-0.2342149365512643,0.23148564493956203,0.9908350575434165
+degron,75,Stringent,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,-0.056026961314354834,0.12922722545315043,-0.30931232320252966,0.19725840057382002,0.6646124526397443
+degron,75,Stringent,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,0.013852992248805266,0.04129904076033564,-0.06709312764145259,0.09479911213906311,0.7372997361435509
+degron,75,Stringent,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,0.04118415000305711,0.05323475088389727,-0.06315596172938154,0.14552426173549576,0.4391479628297672
+degron,75,Stringent,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.013478165505446582,0.04866796785135981,-0.1088673824941118,0.08191105148321863,0.7818252549451177
+degron,100,Relaxed,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+degron,100,Relaxed,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.12843052067861865,0.03716573899133677,-0.20127536910163873,-0.05558567225559857,0.0005490369783796485
+degron,100,Relaxed,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.17287694370212903,0.08719783679611211,0.001969183581749301,0.34378470382250875,0.04741403445210429
+degron,100,Relaxed,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.14114741340611825,0.09501150582589461,-0.045075138012635185,0.3273699648248717,0.13738963394343517
+degron,100,Relaxed,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.22122743889343296,0.08938472297059744,0.046033381871061985,0.39642149591580395,0.013323513434999676
+degron,100,Relaxed,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.17287694370212903,0.08719783679611211,0.001969183581749301,0.34378470382250875,0.04741403445210429
+degron,100,Relaxed,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.2695779340847369,0.0966030865854353,0.08023588437728371,0.4589199837921901,0.005261488612752727
+degron,100,Relaxed,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.08008002548731472,0.025882984311193305,-0.1308106747372536,-0.029349376237375838,0.0019752707272358222
+degron,100,Relaxed,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.12843052067861865,0.03716573899133677,-0.20127536910163873,-0.05558567225559857,0.0005490369783796485
+degron,100,Relaxed,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.03172953029601078,0.030247764836899987,-0.09101514937633476,0.027556088784313197,0.2941838246902989
+degron,100,Stringent,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+degron,100,Stringent,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",0.0298509962702323,0.04260565416781313,-0.05365608589868144,0.11335807843914604,0.4835310680035976
+degron,100,Stringent,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",-0.046216638597621186,0.11451600653416304,-0.27066801140458074,0.17823473420933836,0.686519869653168
+degron,100,Stringent,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",-0.03525957244334954,0.13808853888575437,-0.3059131086594281,0.23539396377272903,0.7984602567957106
+degron,100,Stringent,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,-0.05566360365560151,0.1178002575170484,-0.28655210838901635,0.17522490107781336,0.6365518776377456
+degron,100,Stringent,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,-0.046216638597621186,0.11451600653416304,-0.27066801140458074,0.17823473420933836,0.686519869653168
+degron,100,Stringent,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,-0.06511056871358184,0.12624786786814196,-0.3125563897351401,0.1823352523079764,0.606038816710613
+degron,100,Stringent,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,0.02040403121225197,0.03882403003409749,-0.05569106765457911,0.09649913007908305,0.5991997906584919
+degron,100,Stringent,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,0.0298509962702323,0.04260565416781313,-0.05365608589868144,0.11335807843914604,0.4835310680035976
+degron,100,Stringent,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,0.010957066154271645,0.04998007003524695,-0.08700387111481239,0.10891800342335567,0.8264718940128288
+hackett,10,Relaxed,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+hackett,10,Relaxed,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.13536625162895574,0.08464124135219284,-0.30126308467925367,0.030530581421342212,0.1097552338935803
+hackett,10,Relaxed,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.5628588958321455,0.1595283383065805,0.25018335275124776,0.8755344389130433,0.0004182867995326414
+hackett,10,Relaxed,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.2517117490291765,0.1761917498005345,-0.09362408057987115,0.5970475786382241,0.15311235403886989
+hackett,10,Relaxed,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.4749684482451389,0.1544402082882473,0.1722656400001742,0.7776712564901036,0.0021020657281776212
+hackett,10,Relaxed,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.5628588958321455,0.1595283383065805,0.25018335275124776,0.8755344389130433,0.0004182867995326414
+hackett,10,Relaxed,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.38707800065813225,0.1721788916754541,0.049607372974242225,0.7245486283420223,0.024568838731809026
+hackett,10,Relaxed,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.22325669921596242,0.06671842458550668,-0.3540248114035555,-0.09248858702836932,0.000819117497878857
+hackett,10,Relaxed,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.13536625162895574,0.08464124135219284,-0.30126308467925367,0.030530581421342212,0.1097552338935803
+hackett,10,Relaxed,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.31114714680296907,0.09555031245326137,-0.49842575921136134,-0.12386853439457679,0.0011284669332755032
+hackett,10,Stringent,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+hackett,10,Stringent,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.09601734414250664,0.08644562749282124,-0.26545077402843625,0.073416085743423,0.26668661559552587
+hackett,10,Stringent,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.7125839276018694,0.19186787567835503,0.3365228912722935,1.0886449639314453,0.00020406497560358477
+hackett,10,Stringent,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.37135609666303293,0.19740555917529487,-0.015558799320544991,0.7582709926466109,0.0599469504696322
+hackett,10,Stringent,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.5899786842037045,0.17708738894205128,0.24288740187728397,0.937069966530125,0.0008635818841301727
+hackett,10,Stringent,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.7125839276018694,0.19186787567835503,0.3365228912722935,1.0886449639314453,0.00020406497560358477
+hackett,10,Stringent,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.46737344080553955,0.1798476126119834,0.11487212008605208,0.819874761525027,0.009357228649297871
+hackett,10,Stringent,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.21862258754067154,0.0751150654368349,-0.36584811579686793,-0.07139705928447515,0.0036084805224815054
+hackett,10,Stringent,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.09601734414250664,0.08644562749282124,-0.26545077402843625,0.073416085743423,0.26668661559552587
+hackett,10,Stringent,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.34122783093883646,0.10124355996042625,-0.5396652084612719,-0.142790453416401,0.0007506846314164737
+hackett,25,Relaxed,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+hackett,25,Relaxed,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.022372884122509762,0.049973944195344754,-0.12032181474538547,0.07557604650036595,0.6543762312789869
+hackett,25,Relaxed,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.6465505861653617,0.11349754030048448,0.4240954071764121,0.8690057651543113,1.2221707273943084e-08
+hackett,25,Relaxed,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.45772489544433254,0.1182449435867623,0.22596480601427843,0.6894849848743867,0.00010839461044937771
+hackett,25,Relaxed,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.563324182866102,0.10739160082918804,0.3528366452408934,0.7738117204913105,1.5584693134027248e-07
+hackett,25,Relaxed,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.6465505861653617,0.11349754030048448,0.4240954071764121,0.8690057651543113,1.2221707273943084e-08
+hackett,25,Relaxed,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.4800977795668423,0.11014706306892667,0.264209535951746,0.6959860231819386,1.3083853735941535e-05
+hackett,25,Relaxed,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.10559928742176947,0.04280665432081306,-0.18950032989056306,-0.02169824495297587,0.013629239735155665
+hackett,25,Relaxed,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.022372884122509762,0.049973944195344754,-0.12032181474538547,0.07557604650036595,0.6543762312789869
+hackett,25,Relaxed,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.18882569072102912,0.055817376411854275,-0.2982277484882635,-0.07942363295379475,0.0007171965309516434
+hackett,25,Stringent,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+hackett,25,Stringent,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",0.03328491800947456,0.05412163747664505,-0.07279349144474974,0.13936332746369884,0.5385533664526304
+hackett,25,Stringent,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.6752755145686337,0.14990355980078302,0.38146453735909897,0.9690864917781683,6.645644187359252e-06
+hackett,25,Stringent,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.5806726185179647,0.1503537102524693,0.2859793464231249,0.8753658906128046,0.00011244238832609039
+hackett,25,Stringent,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.611331607538562,0.14063330355527756,0.33569033257021796,0.886972882506906,1.3801831553384111e-05
+hackett,25,Stringent,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.6752755145686337,0.14990355980078302,0.38146453735909897,0.9690864917781683,6.645644187359252e-06
+hackett,25,Stringent,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.5473877005084902,0.1389133046687893,0.27511762335766315,0.8196577776593172,8.1312381492605e-05
+hackett,25,Stringent,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.030658989020597216,0.043399115235936606,-0.11572125488303296,0.05440327684183853,0.47991286199493177
+hackett,25,Stringent,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,0.03328491800947456,0.05412163747664505,-0.07279349144474974,0.13936332746369884,0.5385533664526304
+hackett,25,Stringent,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.09460289605066896,0.055229938263408676,-0.20285357504694995,0.013647782945612044,0.0867324881549516
+hackett,50,Relaxed,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+hackett,50,Relaxed,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",0.0077844383542372,0.04605480544250088,-0.08248298031306453,0.09805185702153893,0.8657765525005185
+hackett,50,Relaxed,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.6754471606261078,0.10036774359424604,0.47872638318138555,0.87216793807083,1.6998582047211548e-11
+hackett,50,Relaxed,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.5818474087362301,0.09726284872334298,0.3912122252384779,0.7724825922339823,2.2012155503690646e-09
+hackett,50,Relaxed,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.6247550655040504,0.0910903593625355,0.4462179611534808,0.8032921698546199,6.952407914003677e-12
+hackett,50,Relaxed,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.6754471606261078,0.10036774359424604,0.47872638318138555,0.87216793807083,1.6998582047211548e-11
+hackett,50,Relaxed,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.5740629703819928,0.09066572615592339,0.396358147116383,0.7517677936476026,2.425649043843712e-10
+hackett,50,Relaxed,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.04290765676782021,0.030023053872625365,-0.10175284235816592,0.015937528822525505,0.15295912160681663
+hackett,50,Relaxed,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,0.0077844383542372,0.04605480544250088,-0.08248298031306453,0.09805185702153893,0.8657765525005185
+hackett,50,Relaxed,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.09359975188987768,0.037158755890368766,-0.16643091343500047,-0.020768590344754895,0.011771703175770719
+hackett,50,Stringent,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+hackett,50,Stringent,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",0.0412991365683269,0.04480074865697843,-0.046510330799350824,0.12910860393600462,0.3566118715753013
+hackett,50,Stringent,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.653749975807157,0.1302797729867392,0.39840162075314817,0.9090983308611658,5.219950881514131e-07
+hackett,50,Stringent,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.6321133425766986,0.12648489538850213,0.38420294761523444,0.8800237375381628,5.806625267592632e-07
+hackett,50,Stringent,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.6222820909077644,0.12369743051435649,0.37983512709962575,0.8647290547159031,4.887453290373976e-07
+hackett,50,Stringent,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.653749975807157,0.1302797729867392,0.39840162075314817,0.9090983308611658,5.219950881514131e-07
+hackett,50,Stringent,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.5908142060083716,0.1231914235004262,0.34935901594753627,0.832269396069207,1.6194305583119032e-06
+hackett,50,Stringent,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,0.009831251668934227,0.02963188801655814,-0.048247248843519726,0.06790975218138817,0.74005579861055
+hackett,50,Stringent,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,0.0412991365683269,0.04480074865697843,-0.046510330799350824,0.12910860393600462,0.3566118715753013
+hackett,50,Stringent,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.02163663323045839,0.03599761014922364,-0.09219194912293673,0.048918682662019944,0.5478016952764461
+hackett,75,Relaxed,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+hackett,75,Relaxed,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",0.016313358107842013,0.03630024577747377,-0.054835123616006565,0.08746183983169059,0.6531425818303278
+hackett,75,Relaxed,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.6508088495793869,0.1003268968701816,0.45416813171383097,0.8474495674449428,8.763028899339693e-11
+hackett,75,Relaxed,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.5923901137997403,0.09228859362588787,0.4115044702930001,0.7732757573064805,1.3727366793518622e-10
+hackett,75,Relaxed,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.6134428026356425,0.09045517029542327,0.4361506688566129,0.7907349364146722,1.1874287483505107e-11
+hackett,75,Relaxed,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.6508088495793869,0.1003268968701816,0.45416813171383097,0.8474495674449428,8.763028899339693e-11
+hackett,75,Relaxed,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.5760767556918982,0.08690538652266927,0.4057421981074664,0.7464113132763299,3.3847080879706813e-11
+hackett,75,Relaxed,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.021052688835902278,0.02260192566192744,-0.06535246313328005,0.023247085461475497,0.35161797345188717
+hackett,75,Relaxed,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,0.016313358107842013,0.03630024577747377,-0.054835123616006565,0.08746183983169059,0.6531425818303278
+hackett,75,Relaxed,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.058418735779646624,0.030947423473629245,-0.11907568578795993,0.002238214228666692,0.059069342059623074
+hackett,75,Stringent,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+hackett,75,Stringent,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",0.048192090902344,0.041759843127450624,-0.03365720162745922,0.13004138343214722,0.24848807457642874
+hackett,75,Stringent,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.6065246483365556,0.12701233162031353,0.35758047836074114,0.8554688183123701,1.7942086652953141e-06
+hackett,75,Stringent,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.6013973969285952,0.12311761551366349,0.36008687052181476,0.8427079233353756,1.0356603989212045e-06
+hackett,75,Stringent,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.5798649771814034,0.12020871845383246,0.34425588901189175,0.815474065350915,1.4083595320969216e-06
+hackett,75,Stringent,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.6065246483365556,0.12701233162031353,0.35758047836074114,0.8554688183123701,1.7942086652953141e-06
+hackett,75,Stringent,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.5532053060262512,0.11874741573008146,0.3204603711952915,0.7859502408572108,3.1825523831979834e-06
+hackett,75,Stringent,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,0.021532419747191778,0.028401115477762987,-0.03413376658922367,0.07719860608360724,0.44835878622875935
+hackett,75,Stringent,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,0.048192090902344,0.041759843127450624,-0.03365720162745922,0.13004138343214722,0.24848807457642874
+hackett,75,Stringent,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.0051272514079604425,0.03467234293077038,-0.07308504355227038,0.0628305407363495,0.8824396270857096
+hackett,100,Relaxed,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+hackett,100,Relaxed,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",0.030541178056551987,0.03816825742658945,-0.04426860649956332,0.1053509626126673,0.42361104122953286
+hackett,100,Relaxed,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.6240258972291794,0.09343916852757427,0.44088512691513393,0.807166667543225,2.4153403324456754e-11
+hackett,100,Relaxed,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.585000961208513,0.08841517798767805,0.411707212352664,0.758294710064362,3.6774842284415613e-11
+hackett,100,Relaxed,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.5892428401905703,0.08421179926988757,0.42418771362159063,0.75429796675955,2.612160679365645e-12
+hackett,100,Relaxed,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.6240258972291794,0.09343916852757427,0.44088512691513393,0.807166667543225,2.4153403324456754e-11
+hackett,100,Relaxed,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.554459783151961,0.08153917426164947,0.394643001599128,0.714276564704794,1.046779633022507e-11
+hackett,100,Relaxed,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.0042418789820572456,0.02182806971762599,-0.04702489562860418,0.03854113766448969,0.8459164137251929
+hackett,100,Relaxed,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,0.030541178056551987,0.03816825742658945,-0.04426860649956332,0.1053509626126673,0.42361104122953286
+hackett,100,Relaxed,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.03902493602066648,0.026313005568826105,-0.09059842693556563,0.012548554894232684,0.13804665817681258
+hackett,100,Stringent,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+hackett,100,Stringent,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",0.0685568972229029,0.04043322903377824,-0.010692231683302453,0.14780602612910826,0.0899695599236779
+hackett,100,Stringent,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.5771283589105036,0.11923717112375307,0.3434235035079476,0.8108332143130597,1.2972711998611003e-06
+hackett,100,Stringent,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.599342336161264,0.11312658631841317,0.37761422697717417,0.8210704453453538,1.1709110315694214e-07
+hackett,100,Stringent,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.5539568989244323,0.11392095082162194,0.3306718353140533,0.7772419625348114,1.1582872002245996e-06
+hackett,100,Stringent,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.5771283589105036,0.11923717112375307,0.3434235035079476,0.8108332143130597,1.2972711998611003e-06
+hackett,100,Stringent,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.530785438938361,0.11470065195049076,0.30597216111539915,0.755598716761323,3.699789714002011e-06
+hackett,100,Stringent,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,0.04538543723683164,0.0271841553418277,-0.007895507233150655,0.09866638170681394,0.09500747812365366
+hackett,100,Stringent,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,0.0685568972229029,0.04043322903377824,-0.010692231683302453,0.14780602612910826,0.0899695599236779
+hackett,100,Stringent,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,0.022213977250760353,0.03550897149252929,-0.047383606874597056,0.09181156137611776,0.5315853818428583
+hu_reimand,10,Relaxed,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+hu_reimand,10,Relaxed,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.17475816441431746,0.10910721987524025,-0.38860831536978835,0.03909198654115342,0.10921967318277608
+hu_reimand,10,Relaxed,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.16456990367846366,0.15129920494031,-0.13197653800454393,0.4611163453614713,0.27672243524099027
+hu_reimand,10,Relaxed,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.16385484262855865,0.15924812482209094,-0.1482714820227396,0.4759811672798569,0.30351354497351857
+hu_reimand,10,Relaxed,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.2515914553606699,0.1399578222158764,-0.02272587618244787,0.5259087869037877,0.0722367085639705
+hu_reimand,10,Relaxed,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.16456990367846366,0.15129920494031,-0.13197653800454393,0.4611163453614713,0.27672243524099027
+hu_reimand,10,Relaxed,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.3386130070428761,0.1600634366579538,0.024888671193286638,0.6523373428924656,0.034387989615714216
+hu_reimand,10,Relaxed,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.08773661273211125,0.07417458667155256,-0.23311880260835427,0.057645577144131765,0.23687286033814192
+hu_reimand,10,Relaxed,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.17475816441431746,0.10910721987524025,-0.38860831536978835,0.03909198654115342,0.10921967318277608
+hu_reimand,10,Relaxed,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.0007150610499050136,0.0918407445439674,-0.18072292035608112,0.1792927982562711,0.9937878290259372
+hu_reimand,10,Stringent,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+hu_reimand,10,Stringent,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.36865251175624314,0.18822913176277822,-0.7375816100112884,0.00027658649880218933,0.05016778566294342
+hu_reimand,10,Stringent,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.012039301414327177,0.25348644864783393,-0.4847941379354273,0.5088727407640816,0.9621188330534268
+hu_reimand,10,Stringent,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.17551029940244287,0.23980002265678244,-0.2944977450048507,0.6455183438097364,0.46422791899526283
+hu_reimand,10,Stringent,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.2781010562865066,0.22229030825131332,-0.1575879478860675,0.7137900604590808,0.21090841391591753
+hu_reimand,10,Stringent,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.012039301414327177,0.25348644864783393,-0.4847941379354273,0.5088727407640816,0.9621188330534268
+hu_reimand,10,Stringent,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.544162811158686,0.24632364583477864,0.06136846532251988,1.0269571569948521,0.027165076230185523
+hu_reimand,10,Stringent,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.10259075688406373,0.11691114063970134,-0.33173659253787835,0.12655507876975092,0.3802094024015591
+hu_reimand,10,Stringent,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.36865251175624314,0.18822913176277822,-0.7375816100112884,0.00027658649880218933,0.05016778566294342
+hu_reimand,10,Stringent,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,0.16347099798811568,0.13420499032332342,-0.09957078304559822,0.4265127790218296,0.22319758420999813
+hu_reimand,25,Relaxed,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+hu_reimand,25,Relaxed,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.1298511381446911,0.06137817451503532,-0.2501523601941603,-0.009549916095221878,0.03437957391967088
+hu_reimand,25,Relaxed,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.09105412350922834,0.09437506212491473,-0.09392099825560452,0.2760292452740612,0.33463935023369495
+hu_reimand,25,Relaxed,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.13746467159157982,0.10388582591143342,-0.06615154719482966,0.3410808903779893,0.1857594457463293
+hu_reimand,25,Relaxed,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.17918496662274963,0.08668182692202295,0.009288585855584647,0.3490813473899146,0.03871933935407283
+hu_reimand,25,Relaxed,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.09105412350922834,0.09437506212491473,-0.09392099825560452,0.2760292452740612,0.33463935023369495
+hu_reimand,25,Relaxed,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.2673158097362709,0.0981707770443462,0.07490108672935236,0.4597305327431894,0.006469847330995087
+hu_reimand,25,Relaxed,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.04172029503116981,0.04497133629035499,-0.12986411416026558,0.04642352409792597,0.3535587508288406
+hu_reimand,25,Relaxed,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.1298511381446911,0.06137817451503532,-0.2501523601941603,-0.009549916095221878,0.03437957391967088
+hu_reimand,25,Relaxed,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,0.04641054808235148,0.06159738182890101,-0.07432032030229449,0.16714141646699746,0.4511795392354153
+hu_reimand,25,Stringent,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+hu_reimand,25,Stringent,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.2569280377136993,0.11051593110048714,-0.47353926267065416,-0.04031681275674451,0.02008236605204124
+hu_reimand,25,Stringent,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",-0.09826172628496262,0.1504941937115405,-0.39323034595958195,0.19670689338965675,0.5138033249626337
+hu_reimand,25,Stringent,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.062434794926615814,0.1579161742131181,-0.24708090653109566,0.37195049638432726,0.6925722890910964
+hu_reimand,25,Stringent,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.11055055317767626,0.13697793285801618,-0.15792619522403545,0.37902730157938797,0.4196271100559468
+hu_reimand,25,Stringent,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,-0.09826172628496262,0.1504941937115405,-0.39323034595958195,0.19670689338965675,0.5138033249626337
+hu_reimand,25,Stringent,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.3193628326403151,0.15023878469040133,0.024894814647128505,0.6138308506335017,0.03352810939635912
+hu_reimand,25,Stringent,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.04811575825106045,0.07900004233028252,-0.20295584121841417,0.10672432471629326,0.5424847328123328
+hu_reimand,25,Stringent,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.2569280377136993,0.11051593110048714,-0.47353926267065416,-0.04031681275674451,0.02008236605204124
+hu_reimand,25,Stringent,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,0.16069652121157843,0.08923300362192393,-0.01420016588739248,0.33559320831054934,0.07172428769778155
+hu_reimand,50,Relaxed,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+hu_reimand,50,Relaxed,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.19687523455020195,0.0524140346544163,-0.2996067424728579,-0.09414372662754601,0.00017254390263739643
+hu_reimand,50,Relaxed,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.13317666938887118,0.07465129715955893,-0.013139873043864325,0.2794932118216067,0.07442637462822636
+hu_reimand,50,Relaxed,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.16920644937310958,0.08074495612913239,0.010946335360010107,0.32746656338620905,0.03612063687993487
+hu_reimand,50,Relaxed,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.24962917665609136,0.06814029176020084,0.1160742048060977,0.383184148506085,0.0002488318965740847
+hu_reimand,50,Relaxed,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.13317666938887118,0.07465129715955893,-0.013139873043864325,0.2794932118216067,0.07442637462822636
+hu_reimand,50,Relaxed,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.36608168392331153,0.07424853569456921,0.22055455396195586,0.5116088138846672,8.202349589225662e-07
+hu_reimand,50,Relaxed,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.08042272728298178,0.03592766019553175,-0.150840941266224,-0.010004513299739545,0.025190897132798436
+hu_reimand,50,Relaxed,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.19687523455020195,0.0524140346544163,-0.2996067424728579,-0.09414372662754601,0.00017254390263739643
+hu_reimand,50,Relaxed,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,0.0360297799842384,0.04042060122708151,-0.04319459842084135,0.11525415838931814,0.37272979542532847
+hu_reimand,50,Stringent,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+hu_reimand,50,Stringent,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.3104517224978398,0.09815835655860701,-0.5028421013527096,-0.11806134364297008,0.0015627893219590243
+hu_reimand,50,Stringent,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.01322414381823378,0.13631253290149248,-0.2539484206686915,0.28039670830515906,0.9227157440198819
+hu_reimand,50,Stringent,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.040951319703115274,0.15323295607892237,-0.2593852742115726,0.34128791361780314,0.7892776248160354
+hu_reimand,50,Stringent,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.18231359300959443,0.1341816948385552,-0.08068252887397376,0.4453097148931626,0.1742394885877423
+hu_reimand,50,Stringent,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.01322414381823378,0.13631253290149248,-0.2539484206686915,0.28039670830515906,0.9227157440198819
+hu_reimand,50,Stringent,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.3514030422009551,0.15452549411830152,0.04853307372908411,0.6542730106728261,0.022961291124850944
+hu_reimand,50,Stringent,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.14136227330647916,0.0646471719934578,-0.2680707304136565,-0.014653816199301867,0.02876635001515572
+hu_reimand,50,Stringent,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.3104517224978398,0.09815835655860701,-0.5028421013527096,-0.11806134364297008,0.0015627893219590243
+hu_reimand,50,Stringent,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,0.027727175884881494,0.07192517799941976,-0.11324617299398124,0.16870052476374423,0.6998668029049142
+hu_reimand,75,Relaxed,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+hu_reimand,75,Relaxed,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.21883373234162776,0.04594138341960037,-0.3088788438440445,-0.12878862083921103,1.9042892456886526e-06
+hu_reimand,75,Relaxed,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.1139975552467508,0.06600497420705075,-0.01537219419906867,0.24336730469257029,0.08414871458034943
+hu_reimand,75,Relaxed,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.16799446657676587,0.06610142749522409,0.03843566868612666,0.29755326446740504,0.011038898754860233
+hu_reimand,75,Relaxed,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.2504128770825722,0.057695705251812196,0.13732929478902028,0.3634964593761241,1.4233089402199317e-05
+hu_reimand,75,Relaxed,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.1139975552467508,0.06600497420705075,-0.01537219419906867,0.24336730469257029,0.08414871458034943
+hu_reimand,75,Relaxed,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.3868281989183936,0.06051672321097621,0.2682154214248802,0.505440976411907,1.6363604983693765e-10
+hu_reimand,75,Relaxed,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.08241841050580634,0.028126356832353244,-0.13754606989721868,-0.027290751114393982,0.0033864470238785635
+hu_reimand,75,Relaxed,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.21883373234162776,0.04594138341960037,-0.3088788438440445,-0.12878862083921103,1.9042892456886526e-06
+hu_reimand,75,Relaxed,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,0.053996911330015065,0.02886026309780212,-0.002569204341677088,0.11056302700170723,0.06134815925592492
+hu_reimand,75,Stringent,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+hu_reimand,75,Stringent,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.22083740764786236,0.0855450496874577,-0.3885057050352795,-0.05316911026044527,0.009836245733151632
+hu_reimand,75,Stringent,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.060101872556051796,0.13978725975456438,-0.2138811565628944,0.334084901674998,0.6672302424386459
+hu_reimand,75,Stringent,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.10085898846015628,0.15392321559019714,-0.2008305140966301,0.4025484910169427,0.5123034552651723
+hu_reimand,75,Stringent,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.19089913433203523,0.1340238465542514,-0.0717876049142975,0.453585873578368,0.1543402831593247
+hu_reimand,75,Stringent,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.060101872556051796,0.13978725975456438,-0.2138811565628944,0.334084901674998,0.6672302424386459
+hu_reimand,75,Stringent,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.32169639610801865,0.1421922973576887,0.0429994932869488,0.6003932989290885,0.023672465401180294
+hu_reimand,75,Stringent,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.09004014587187895,0.05329667922885537,-0.19450163716043548,0.014421345416677583,0.09114015647896066
+hu_reimand,75,Stringent,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.22083740764786236,0.0855450496874577,-0.3885057050352795,-0.05316911026044527,0.009836245733151632
+hu_reimand,75,Stringent,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,0.04075711590410449,0.04687708432453728,-0.051121969371988575,0.13263620118019756,0.3846029701888809
+hu_reimand,100,Relaxed,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+hu_reimand,100,Relaxed,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.2073975624386903,0.04966764602500012,-0.30474614864769056,-0.11004897622969008,2.970613165364036e-05
+hu_reimand,100,Relaxed,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.10211561053881552,0.062274647084369056,-0.019942697746547833,0.22417391882417886,0.10105462639416493
+hu_reimand,100,Relaxed,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.15773695242730046,0.06514283401736597,0.030056997753263176,0.2854169071013377,0.015460792757935738
+hu_reimand,100,Relaxed,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.23362506270240313,0.05247958064360798,0.1307650846409315,0.33648504076387475,8.518017721096126e-06
+hu_reimand,100,Relaxed,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.10211561053881552,0.062274647084369056,-0.019942697746547833,0.22417391882417886,0.10105462639416493
+hu_reimand,100,Relaxed,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.3651345148659908,0.05497444728103325,0.2573845981951656,0.472884431536816,3.0967523178704683e-11
+hu_reimand,100,Relaxed,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.07588811027510267,0.03018678565651262,-0.13505421016186742,-0.01672201038833794,0.01193869048417609
+hu_reimand,100,Relaxed,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.2073975624386903,0.04966764602500012,-0.30474614864769056,-0.11004897622969008,2.970613165364036e-05
+hu_reimand,100,Relaxed,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,0.05562134188848494,0.027344428119082605,0.0020262627750830403,0.10921642100188685,0.04194136412167343
+hu_reimand,100,Stringent,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+hu_reimand,100,Stringent,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.20721683965164084,0.09846089804197972,-0.4002001998139211,-0.014233479489360601,0.03532965132352244
+hu_reimand,100,Stringent,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.030892474797383756,0.14403015793003182,-0.2514066347454786,0.31319158434024613,0.8301679623582976
+hu_reimand,100,Stringent,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.12154318158343447,0.15651183666782162,-0.1852200182854959,0.4283063814523648,0.4374095483047876
+hu_reimand,100,Stringent,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.17982624801622954,0.12789175622700064,-0.07084159418869168,0.43049409022115076,0.15969988898808118
+hu_reimand,100,Stringent,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.030892474797383756,0.14403015793003182,-0.2514066347454786,0.31319158434024613,0.8301679623582976
+hu_reimand,100,Stringent,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.3287600212350753,0.1322589647870139,0.06953245025252808,0.5879875922176225,0.012928616512523009
+hu_reimand,100,Stringent,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.05828306643279506,0.057742646208997474,-0.1714586530024301,0.054892520136839984,0.3128024375212094
+hu_reimand,100,Stringent,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.20721683965164084,0.09846089804197972,-0.4002001998139211,-0.014233479489360601,0.03532965132352244
+hu_reimand,100,Stringent,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,0.09065070678605071,0.049983952198992265,-0.0073178395239741345,0.18861925309607555,0.06973991277866612
+kemmeren,10,Relaxed,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+kemmeren,10,Relaxed,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.07162884999771829,0.08683147927558782,-0.24181854937787042,0.09856084938243384,0.4094181478443366
+kemmeren,10,Relaxed,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.14979751655505374,0.13465332563014176,-0.1141230016800241,0.4137180347901316,0.26593697924020543
+kemmeren,10,Relaxed,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.1442165345788095,0.14550763102951758,-0.14097842223904494,0.42941149139666396,0.3216235947711774
+kemmeren,10,Relaxed,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.18282145056579077,0.1295074339998798,-0.07101312007397362,0.43665602120555513,0.158047853025726
+kemmeren,10,Relaxed,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.14979751655505374,0.13465332563014176,-0.1141230016800241,0.4137180347901316,0.26593697924020543
+kemmeren,10,Relaxed,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.2158453845765278,0.1479128669625232,-0.0740638346700177,0.5057546038230734,0.14448973910572174
+kemmeren,10,Relaxed,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.038604915986981264,0.06279692648843398,-0.16168689190431185,0.08447705993034933,0.5387145179212242
+kemmeren,10,Relaxed,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.07162884999771829,0.08683147927558782,-0.24181854937787042,0.09856084938243384,0.4094181478443366
+kemmeren,10,Relaxed,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.005580981976244237,0.08253838836241208,-0.1673562231665719,0.15619425921408342,0.9460906788591386
+kemmeren,10,Stringent,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+kemmeren,10,Stringent,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.060251968760875574,0.1001283256171202,-0.2565034869704312,0.13599954944868003,0.5473422321515695
+kemmeren,10,Stringent,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.026816226796335055,0.19287143478369378,-0.35121178537970477,0.40484423897237487,0.8894210705173169
+kemmeren,10,Stringent,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",-0.07669692320539453,0.20544532747524225,-0.47936976505686935,0.3259759186460802,0.7089100264098553
+kemmeren,10,Stringent,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.0051856361759080455,0.18062601548520493,-0.3488413541750936,0.3592126265269097,0.9770964845364521
+kemmeren,10,Stringent,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.026816226796335055,0.19287143478369378,-0.35121178537970477,0.40484423897237487,0.8894210705173169
+kemmeren,10,Stringent,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,-0.01644495444451896,0.19310068190441304,-0.39492229097716847,0.3620323820881306,0.9321321303513825
+kemmeren,10,Stringent,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.08188255938130258,0.06932577806206451,-0.217761084382949,0.05399596562034385,0.23755221175909458
+kemmeren,10,Stringent,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.060251968760875574,0.1001283256171202,-0.2565034869704312,0.13599954944868003,0.5473422321515695
+kemmeren,10,Stringent,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.10351315000172959,0.09392653610285093,-0.28760916076331744,0.08058286075985824,0.2704334049171213
+kemmeren,25,Relaxed,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+kemmeren,25,Relaxed,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.040462998651841456,0.05325161385965071,-0.14483616181675685,0.06391016451307394,0.4473469475637929
+kemmeren,25,Relaxed,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.1432544241257236,0.09972443439125386,-0.05220546728113398,0.33871431553258113,0.15085933473325436
+kemmeren,25,Relaxed,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.19010460113028907,0.10850687488240772,-0.022568873639230047,0.4027780758998082,0.07977292629396618
+kemmeren,25,Relaxed,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.18691101195392706,0.09864834699338647,-0.006439748153110408,0.38026177206096456,0.05812948522872076
+kemmeren,25,Relaxed,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.1432544241257236,0.09972443439125386,-0.05220546728113398,0.33871431553258113,0.15085933473325436
+kemmeren,25,Relaxed,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.23056759978213054,0.10946361000306698,0.016018924176119276,0.4451162753881418,0.03517481364055149
+kemmeren,25,Relaxed,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,0.003193589176362019,0.038104109474610987,-0.07149046539387552,0.07787764374659956,0.9332057493671265
+kemmeren,25,Relaxed,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.040462998651841456,0.05325161385965071,-0.14483616181675685,0.06391016451307394,0.4473469475637929
+kemmeren,25,Relaxed,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,0.04685017700456548,0.050322598696339316,-0.05178211644025958,0.14548247044939056,0.3518552333355701
+kemmeren,25,Stringent,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+kemmeren,25,Stringent,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",0.03277570072884739,0.059992909782606636,-0.08481040244506162,0.15036180390275639,0.5848417032875218
+kemmeren,25,Stringent,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.01932876440363688,0.1412412178423387,-0.25750402256734695,0.29616155137462075,0.8911498998076832
+kemmeren,25,Stringent,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.03600743382022089,0.13861538406854643,-0.2356787189541301,0.30769358659457186,0.7950450025804383
+kemmeren,25,Stringent,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.01128024874750519,0.1353820527076962,-0.25406857455957943,0.27662907205458975,0.9335958286042602
+kemmeren,25,Stringent,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.01932876440363688,0.1412412178423387,-0.25750402256734695,0.29616155137462075,0.8911498998076832
+kemmeren,25,Stringent,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.0032317330913734996,0.14219805603396576,-0.27547645673519944,0.2819399229179464,0.981868050447617
+kemmeren,25,Stringent,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,0.0247271850727157,0.04005330197067507,-0.05377728678980743,0.10323165693523884,0.5369992987362917
+kemmeren,25,Stringent,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,0.03277570072884739,0.059992909782606636,-0.08481040244506162,0.15036180390275639,0.5848417032875218
+kemmeren,25,Stringent,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,0.01667866941658401,0.05587623054619171,-0.09283874245395174,0.12619608128711976,0.7653268396609868
+kemmeren,50,Relaxed,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+kemmeren,50,Relaxed,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.03371624390735782,0.045550587539369386,-0.12299539548452182,0.05556290766980618,0.45918265648603085
+kemmeren,50,Relaxed,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.24699561014719412,0.08637923184598634,0.0776923157290609,0.41629890456532737,0.0042439930423687515
+kemmeren,50,Relaxed,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.24559428180063797,0.08440186903626573,0.08016661848955714,0.4110219451117188,0.0036163648313617155
+kemmeren,50,Relaxed,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.26315306792759496,0.07990714637993764,0.10653506102291721,0.4197710748322727,0.0009904140593554383
+kemmeren,50,Relaxed,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.24699561014719412,0.08637923184598634,0.0776923157290609,0.41629890456532737,0.0042439930423687515
+kemmeren,50,Relaxed,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.2793105257079958,0.0847593917849652,0.11318211780946402,0.4454389336065276,0.0009830468053906502
+kemmeren,50,Relaxed,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.017558786126956993,0.02651130642950833,-0.06952094672879332,0.03440337447487933,0.50777056898903
+kemmeren,50,Relaxed,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.03371624390735782,0.045550587539369386,-0.12299539548452182,0.05556290766980618,0.45918265648603085
+kemmeren,50,Relaxed,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.0014013283465561521,0.03472844391715749,-0.06946907842418483,0.06666642173107253,0.9678132739404203
+kemmeren,50,Stringent,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+kemmeren,50,Stringent,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",0.020355839173224588,0.04893126438080769,-0.07554943901315848,0.11626111735960766,0.6774035250295327
+kemmeren,50,Stringent,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.018501570164252325,0.13084744835347983,-0.23795942860856814,0.27496256893707277,0.8875555180954586
+kemmeren,50,Stringent,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.007927846179213303,0.1265757675519372,-0.2401606582225836,0.2560163505810102,0.9500585864046697
+kemmeren,50,Stringent,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.00303678858512052,0.13150211174836174,-0.2547073504416685,0.2607809276119095,0.9815760267989754
+kemmeren,50,Stringent,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.018501570164252325,0.13084744835347983,-0.23795942860856814,0.27496256893707277,0.8875555180954586
+kemmeren,50,Stringent,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,-0.012427992994011285,0.13891059700094696,-0.2846927631158673,0.25983677712784475,0.9287103288347655
+kemmeren,50,Stringent,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,0.004891057594092783,0.033545082750391426,-0.06085730459667442,0.07063941978485998,0.8840749332042103
+kemmeren,50,Stringent,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,0.020355839173224588,0.04893126438080769,-0.07554943901315848,0.11626111735960766,0.6774035250295327
+kemmeren,50,Stringent,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.010573723985039023,0.04108374898637594,-0.09109787199833586,0.06995042402825782,0.796893168783312
+kemmeren,75,Relaxed,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+kemmeren,75,Relaxed,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.005171735331497909,0.04527027538289259,-0.09390147508196739,0.08355800441897157,0.9090465096746576
+kemmeren,75,Relaxed,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.2827349450045338,0.07661755656086396,0.13256453414524041,0.43290535586382717,0.00022406817722876027
+kemmeren,75,Relaxed,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.2554625233576653,0.07362317429501872,0.11116110173942859,0.39976394497590195,0.0005207187632681373
+kemmeren,75,Relaxed,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.2716846018468485,0.06892127608994696,0.13659890071055247,0.40677030298314454,8.081998108412671e-05
+kemmeren,75,Relaxed,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.2827349450045338,0.07661755656086396,0.13256453414524041,0.43290535586382717,0.00022406817722876027
+kemmeren,75,Relaxed,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.2606342586891632,0.07214941100536813,0.11922141311864165,0.4020471042596847,0.00030334811295763256
+kemmeren,75,Relaxed,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.016222078489183195,0.026274431402516087,-0.06771996403811473,0.03527580705974834,0.5369647846143544
+kemmeren,75,Relaxed,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.005171735331497909,0.04527027538289259,-0.09390147508196739,0.08355800441897157,0.9090465096746576
+kemmeren,75,Relaxed,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.027272421646868494,0.0301130626780713,-0.08629402449588824,0.031749181202151255,0.3651118791363397
+kemmeren,75,Stringent,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+kemmeren,75,Stringent,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",0.03889114823791129,0.06296761125554488,-0.08452536982295668,0.16230766629877924,0.5368144215777546
+kemmeren,75,Stringent,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.0355864509677157,0.11085198323145883,-0.1816834361659436,0.252856338101375,0.7481901257831758
+kemmeren,75,Stringent,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.06492592254697671,0.09988654735210643,-0.1308517102631519,0.2607035553571053,0.5156943765527133
+kemmeren,75,Stringent,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.03081061263839056,0.11571857280368852,-0.19599779005683896,0.2576190153336201,0.7900430666463697
+kemmeren,75,Stringent,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.0355864509677157,0.11085198323145883,-0.1816834361659436,0.252856338101375,0.7481901257831758
+kemmeren,75,Stringent,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.026034774309065423,0.12699640318842703,-0.22287817594025155,0.2749477245583824,0.8375689772735821
+kemmeren,75,Stringent,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,0.03411530990858615,0.046005377066222444,-0.05605522914120985,0.12428584895838214,0.45835973008756814
+kemmeren,75,Stringent,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,0.03889114823791129,0.06296761125554488,-0.08452536982295668,0.16230766629877924,0.5368144215777546
+kemmeren,75,Stringent,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,0.029339471579261013,0.04362042865998934,-0.05615656859431809,0.11483551175284012,0.5011963855226176
+kemmeren,100,Relaxed,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+kemmeren,100,Relaxed,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",-0.008442572639198398,0.04506238617281557,-0.09676484953791692,0.07987970425952012,0.8513838809944332
+kemmeren,100,Relaxed,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.2690113044638455,0.0703508580586341,0.1311236226689227,0.40689898625876836,0.00013138253109207566
+kemmeren,100,Relaxed,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.26869157440777114,0.06626275878386059,0.13881656719140437,0.39856658162413794,5.01469680741043e-05
+kemmeren,100,Relaxed,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.27307272575540753,0.062448543659782765,0.1506735801822333,0.39547187132858175,1.2268348376446524e-05
+kemmeren,100,Relaxed,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.2690113044638455,0.0703508580586341,0.1311236226689227,0.40689898625876836,0.00013138253109207566
+kemmeren,100,Relaxed,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.27713414704696954,0.066398756279394,0.1469925847393573,0.4072757093545818,2.995802072480092e-05
+kemmeren,100,Relaxed,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,-0.004381151347636392,0.025976026633377863,-0.055294163549057,0.04653186085378422,0.8660630326661625
+kemmeren,100,Relaxed,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,-0.008442572639198398,0.04506238617281557,-0.09676484953791692,0.07987970425952012,0.8513838809944332
+kemmeren,100,Relaxed,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,-0.0003197300560743854,0.029619016295427677,-0.05837300199511263,0.05773354188296386,0.9913871980612016
+kemmeren,100,Stringent,cell,,,,ChIP-exo,peak_calling,500bp,"cell: ChIP-exo, peak_calling, 500bp",0.0,0.0,0.0,0.0,
+kemmeren,100,Stringent,cell,,,,ChIP-exo,promoter_enrichment,500bp,"cell: ChIP-exo, promoter_enrichment, 500bp",0.07035701126877303,0.06341042590047222,-0.05392742349615251,0.19464144603369857,0.2671931694030474
+kemmeren,100,Stringent,cell,,,,ChEC,peak_calling,500bp,"cell: ChEC, peak_calling, 500bp",0.049615707946585326,0.1101421981271208,-0.16626300038257144,0.2654944162757421,0.6523718955345755
+kemmeren,100,Stringent,cell,,,,ChEC,promoter_enrichment,500bp,"cell: ChEC, promoter_enrichment, 500bp",0.07579928129331454,0.09583936687932713,-0.11204587779016664,0.2636444403767957,0.4290027988371867
+kemmeren,100,Stringent,effect,assay,ChEC,ChIP-exo,,,,assay: ChEC vs ChIP-exo,0.027528988985563416,0.11322349122529055,-0.19438905381600605,0.24944703178713287,0.8078981129337282
+kemmeren,100,Stringent,effect,assay,ChEC,ChIP-exo,,peak_calling,,assay: ChEC vs ChIP-exo | peak_calling,0.049615707946585326,0.1101421981271208,-0.16626300038257144,0.2654944162757421,0.6523718955345755
+kemmeren,100,Stringent,effect,assay,ChEC,ChIP-exo,,promoter_enrichment,,assay: ChEC vs ChIP-exo | promoter_enrichment,0.005442270024541507,0.12255834171417412,-0.23477207973523978,0.2456566197843228,0.9645811413077126
+kemmeren,100,Stringent,effect,method,promoter_enrichment,peak_calling,,,,method: promoter_enrichment vs peak_calling,0.04827029230775112,0.044957962906073054,-0.039847314988152055,0.1363878996036543,0.28296785654889745
+kemmeren,100,Stringent,effect,method,promoter_enrichment,peak_calling,ChIP-exo,,,method: promoter_enrichment vs peak_calling | ChIP-exo,0.07035701126877303,0.06341042590047222,-0.05392742349615251,0.19464144603369857,0.2671931694030474
+kemmeren,100,Stringent,effect,method,promoter_enrichment,peak_calling,ChEC,,,method: promoter_enrichment vs peak_calling | ChEC,0.02618357334672921,0.0391699852688729,-0.05058959778026167,0.10295674447372008,0.5038399254701089

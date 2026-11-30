@@ -1,0 +1,41 @@
+68,320 cells after averaging replicates; dropping nothing
+
+Interaction tests (Wald p, cluster-robust):
+perturbation_db  top_n  criteria  n_cells  n_regulators  n_units  n_datasets  n_dropped_no_response  p_assay:method  p_assay:promoter_set  p_method:promoter_set  p_3way  p_equal_assay_avg  p_equal_assay_all  p_equal_method_avg  p_equal_method_all  p_equal_promoter_set_avg  p_equal_promoter_set_all  p_het_overall
+         pooled     10   Relaxed     6224           131      391           4                     38          0.2007                0.5133                 0.0828  0.7177             0.0005             0.0163              0.0000              0.0000                    0.0000                    0.0002            0.0
+         pooled     10 Stringent     4576           121      287           4                    142          0.5754                0.0055                 0.0753  0.4315             0.0050             0.0003              0.0000              0.0000                    0.0001                    0.0001            0.0
+         pooled     25   Relaxed     6464           131      406           4                     23          0.9889                0.4032                 0.0101  0.4473             0.0000             0.0025              0.0006              0.0137                    0.0000                    0.0000            0.0
+         pooled     25 Stringent     4888           123      307           4                    122          0.5794                0.6240                 0.2769  0.8263             0.0058             0.1148              0.2090              0.4970                    0.0000                    0.0014            0.0
+         pooled     50   Relaxed     6592           131      414           4                     15          0.0689                0.0857                 0.0006  0.0076             0.0000             0.0000              0.0004              0.0000                    0.0000                    0.0000            0.0
+         pooled     50 Stringent     5176           126      325           4                    104          0.9870                0.9331                 0.0658  0.0152             0.0009             0.0006              0.3059              0.0120                    0.0000                    0.0000            0.0
+         pooled     75   Relaxed     6672           131      419           4                     10          0.0030                0.1167                 0.0000  0.0042             0.0000             0.0000              0.0000              0.0000                    0.0000                    0.0000            0.0
+         pooled     75 Stringent     5464           126      343           4                     86          0.2586                0.1562                 0.0005  0.0515             0.0001             0.0006              0.2250              0.0000                    0.0000                    0.0000            0.0
+         pooled    100   Relaxed     6688           131      420           4                      9          0.0003                0.0005                 0.0000  0.0003             0.0000             0.0000              0.0000              0.0000                    0.0000                    0.0000            0.0
+         pooled    100 Stringent     5608           127      352           4                     77          0.2061                0.2013                 0.0000  0.0529             0.0003             0.0003              0.6083              0.0000                    0.0000                    0.0000            0.0
+
+Candidates for the next removal:
+   subset       factor               level  slices  frac_worse_than_all  frac_sig_worse_than_all  frac_sig_better_than_any  median_OR_closest_alt  median_OR_best_alt
+  Relaxed        assay            ChIP-exo       5                  1.0                      1.0                       0.0                  1.382               1.382
+  Relaxed       method promoter_enrichment       5                  1.0                      1.0                       0.0                  1.061               1.061
+  Relaxed promoter_set          intergenic       5                  1.0                      0.6                       0.0                  1.034               1.075
+  Relaxed        assay                ChEC       5                  0.0                      0.0                       1.0                  0.724               0.724
+  Relaxed       method        peak_calling       5                  0.0                      0.0                       1.0                  0.943               0.943
+  Relaxed promoter_set                kang       5                  0.0                      0.0                       0.8                  0.953               1.025
+  Relaxed promoter_set              mindel       5                  0.0                      0.0                       0.8                  0.967               1.034
+  Relaxed promoter_set               500bp       5                  0.0                      0.0                       1.0                  0.930               0.993
+Stringent        assay            ChIP-exo       5                  1.0                      1.0                       0.0                  1.319               1.319
+Stringent promoter_set          intergenic       5                  1.0                      0.8                       0.0                  1.037               1.092
+Stringent       method promoter_enrichment       5                  1.0                      0.2                       0.0                  1.021               1.021
+Stringent        assay                ChEC       5                  0.0                      0.0                       1.0                  0.758               0.758
+Stringent       method        peak_calling       5                  0.0                      0.0                       0.2                  0.979               0.979
+Stringent promoter_set                kang       5                  0.0                      0.0                       0.8                  0.953               1.040
+Stringent promoter_set              mindel       5                  0.0                      0.0                       1.0                  0.946               1.035
+Stringent promoter_set               500bp       5                  0.0                      0.0                       1.0                  0.916               0.974
+      all        assay            ChIP-exo      10                  1.0                      1.0                       0.0                  1.353               1.353
+      all promoter_set          intergenic      10                  1.0                      0.7                       0.0                  1.036               1.085
+      all       method promoter_enrichment      10                  1.0                      0.6                       0.0                  1.056               1.056
+      all        assay                ChEC      10                  0.0                      0.0                       1.0                  0.739               0.739
+      all       method        peak_calling      10                  0.0                      0.0                       0.6                  0.947               0.947
+      all promoter_set                kang      10                  0.0                      0.0                       0.8                  0.953               1.031
+      all promoter_set              mindel      10                  0.0                      0.0                       0.9                  0.961               1.034
+      all promoter_set               500bp      10                  0.0                      0.0                       1.0                  0.922               0.976
