@@ -29,6 +29,7 @@ sys.path.insert(0, str(HERE))
 from common import fs  # noqa: E402  (2x font size, Arial, editable SVG text)
 from fig_forest import DIRS, TOPN_COLOR  # noqa: E402
 from fig_params import GRID, MUTED, PROMOTER_LABEL  # noqa: E402
+PROMOTER_LABEL = {**PROMOTER_LABEL, "kang": "700bp Truncated", "mindel": "700bp Extended"}  # app names (fig_params keeps the short ones)
 
 TITLE, LABEL, TICK = fs(10), fs(9), fs(8)  # 20, 18, 16
 CI_LW, MARK_MS, RED_LW = 3.2, 10.5, 2.5
